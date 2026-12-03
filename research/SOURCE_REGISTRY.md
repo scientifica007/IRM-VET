@@ -1,0 +1,22 @@
+# سجل المصادر
+تاريخ الجرد: 2026-12-03. مصادر رسمية، أصول مهنية ومراجع بحثية متمايزة.
+
+| المصدر | الوظيفة | حالة الوصول السابقة |
+|---|---|---|
+| [JORADP](https://www.joradp.dz/) | الأصل للنصوص المنشورة | روابط مرشحة؛ تحقق بصري غير مكتمل |
+| [وزارة التكوين والتعليم المهنيين](https://mvet.gov.dz/) | نشر الوثائق القطاعية | استقصاء مفتوح |
+| [MFEP_DZ](https://github.com/scientifica007/MFEP_DZ) | قاعدة معرفة قانونية قطاعية | فهرس وREADME وذاكرة وdiscovery queue وثلاثة متون FR قرئت |
+| [Training_Programs](https://github.com/scientifica007/Training_Programs) | قاعدة برامج مهيكلة | README وحزمة IAA0713 |
+| [Full_Inspector_Guide](https://github.com/scientifica007/Full_Inspector_Guide/blob/main/docs/SOURCE_REGISTRY.md) | مرجع منهجي تكميلي | سجل المصادر مقروء؛ لا اعتماد علمي تلقائي |
+| [DZ-Private-VET-ERP](https://github.com/scientifica007/DZ-Private-VET-ERP) | خريطة تنظيمية للخاص | شجرة الملفات فقط |
+| [National_Inspection_Platform](https://github.com/scientifica007/National_Inspection_Platform) | عمل تكميلي في التفتيش | شجرة الملفات فقط |
+| [RNFC](https://rnfc.dz/) | مرجعية التكوينات والكفاءات | روابط وردت سابقا، تحقق دوري |
+| Drive / IRM-VET | أرشيف المشروع | فارغ عند الفحص |
+| Drive / Files for my AI | الأصول المهنية السابقة | 27 عنصرا مباشرا؛ فروع مختارة |
+| الورتيلاني 1 | [إعلان أكتوبر 2026](https://www.tobeaurora.com/2026/10/Wartiani-1-OCTOBRE-2026.html) | تقرير سابق: 23/24 أكتوبر، 5.79 GB مضغوط؛ لم يفحص الأرشيف |
+| الورتيلاني 4 | [إعلان سبتمبر 2026](https://www.tobeaurora.com/2026/09/Wartilani-4-septembre-2026.html) | تقرير سابق: 9 سبتمبر، نحو 2 GB؛ لم يفحص الأرشيف |
+
+الفروع المقروءة في Drive: برامج التكوين/IAA/IAA0713، قاعدة البيانات الرسمية/10_NATIONAL_REFERENCE و40_SOURCE_DOCUMENTS، سؤال وجواب Q&A/24 سبتمبر 2026/مراجع. ملفات البيانات الميدانية ليست جزءا من corpus القانوني. لم يفحص كامل الأرشيف عوديا.
+المستودعات الأخرى المفحوصة على مستوى الشجرة فقط: Inspector_Website_001 إلى 005، INSFP_Dashboard_001/002. لا استنتاج عن محتوى غير مقروء.
+
+سياسة النشر: المستودع عام؛ لا نضع روابط خاصة إلى ملفات الأرشيف المهني أو نصوصه الأصلية دون إذن واضح. أسماء ومسارات تكفي للعثور عليها من حساب المالك؛ الروابط الأصلية متاحة للمستخدم في المحادثة.
