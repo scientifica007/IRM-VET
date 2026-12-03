@@ -16,5 +16,5 @@ Institutional Reference Model for Vocational Education and Training
 
 المراجع المساندة: [MFEP_DZ](https://github.com/scientifica007/MFEP_DZ) و[Training_Programs](https://github.com/scientifica007/Training_Programs). هذه الوثائق البحثية لا تشكل نصوصا رسمية ولا شهادة مطابقة.
 
-آخر دراسة: [R14 — هيئات المعهد والتنظيم الداخلي](research/R14_INSFP_GOVERNANCE.md).
+آخر دراسة: [R15 — الورتيلاني والمرجع الوطني RNFC](research/R15_WARTILANI_RNFC_ACQUISITION.md).
 خطة الاسترجاع الموجه: [DOCUMENT_ACQUISITION_PLAN](research/DOCUMENT_ACQUISITION_PLAN.md).
