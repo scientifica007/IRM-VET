@@ -15,3 +15,5 @@ Institutional Reference Model for Vocational Education and Training
 - [سجل الاستقصاء](research/DISCOVERY_LOG.md) · [النواقص](research/MISSING_DOCUMENTS.md) · [التحقق](research/VERIFICATION_STATUS.md) · [الخطوات التالية](research/NEXT_ACTIONS.md)
 
 المراجع المساندة: [MFEP_DZ](https://github.com/scientifica007/MFEP_DZ) و[Training_Programs](https://github.com/scientifica007/Training_Programs). هذه الوثائق البحثية لا تشكل نصوصا رسمية ولا شهادة مطابقة.
+
+آخر دراسة: [R06 — النصوص المؤسسة والمناصب العليا](research/R06_INSTITUTIONAL_TEXTS.md).
