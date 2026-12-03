@@ -52,3 +52,6 @@ R19: استرجاع 3 ملفات raw جديدة (206، المذكرة، referent
 
 
 R20: 7 ملفات raw جديدة (80/24/645/269/01/62/127)، SHA-256 مطابق لmetadata، 4 إعادة استخدام. مرجع الأمن المعلوماتي 2016 النص الكامل المستخرج، غلاف وبصمة R19؛ لا نشر أصل أو رابط خاص. [R20](R20_APPRENTICESHIP_CONTINUING.md).
+
+
+R21: Wartilani4 guide en arabe/pédagogie (63 عنصرا)، 53/61.htm 64/26 إحالة خام، استرجاع43/44 وGUIDE version française (AR)، منشور5 ودليل صيانة2007 من البحث. مجلد MAINTENANCE MECANIQUE 6 PDF و_vti_cnf، لا تنفيذ. 5 PDF و2 HTML SHA مطابق؛ مرفق127 قراءة2/2، لا نشر روابط خاصة. [R21](R21_PEDAGOGICAL_ENGINEERING_RESOURCES.md).
