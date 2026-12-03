@@ -5,10 +5,10 @@
 حسب [README الحزمة](https://github.com/scientifica007/Training_Programs/tree/main/programs/IAA0713): BTS، مستوى 5، طبعة 2023. مرشح أولي.
 | مجموعة | الملفات المرصودة | الحالة |
 |---|---|---|
-| Présentiel | IAA0713FICHEPAR.pdf؛ IAA0713RAP.pdf؛ IAA0713RC.pdf؛ IAA0713PE.pdf | أربعة أصول في Drive؛ تحويل سابق Markdown/JSON |
-| Apprentissage | IAA0713PEAPP.pdf؛ IAA 0713 Prog Apprentissage - Contrôle de Qualité - N 5 Version final-1 Verf.pdf | ملفان؛ تحقق من النسخة المعتمدة |
-| RNFC | C1–C10؛ Q5–Q13، مع Q11 (1) وQ11؛ بطاقة_IAA0713.pdf | 21 ملفا؛ ليست 21 وثيقة متميزة بالضرورة |
-| مجموع | 27 ملفا | جرد أسماء لا تحقق من المتون |
+| Présentiel | IAA0713FICHEPAR.pdf؛ IAA0713RAP.pdf؛ IAA0713RC.pdf؛ IAA0713PE.pdf | أربعة أصول في Drive؛ تحويل سابق Markdown/JSON؛ R08: SHA-256 مطابق 4/4 |
+| Apprentissage | IAA0713PEAPP.pdf؛ IAA 0713 Prog Apprentissage - Contrôle de Qualité - N 5 Version final-1 Verf.pdf | ملفان متطابقان رقميا في R08؛ تحقق من اعتماد النسخة |
+| RNFC | C1–C10؛ Q5–Q13، مع Q11 (1) وQ11؛ بطاقة_IAA0713.pdf | 21 ملفا؛ Q11 وQ11 (1) متطابقان رقميا |
+| مجموع | 27 ملفا | 25 محتوى متميزا على الأكثر؛ لم تفحص كل البصمات |
 
 المسار في Drive: Files for my AI / برامج التكوين / IAA / IAA0713 / Présentiel, Apprentissage, RNFC.
 المستودع: [manifest](https://github.com/scientifica007/Training_Programs/blob/main/programs/IAA0713/manifest.json)، [normalized JSON](https://github.com/scientifica007/Training_Programs/blob/main/programs/IAA0713/IAA0713-program.normalized.json)، [DISCREPANCIES](https://github.com/scientifica007/Training_Programs/blob/main/programs/IAA0713/DISCREPANCIES.md). لا تصحيح صامت للتناقضات.
@@ -24,3 +24,6 @@
 صناعات غذائية (IAA0713)؛ إعلام آلي (برمجيات)؛ كهرباء/إلكترونيك (أوتوماتيك)؛ صناعة ميكانيكية (صيانة)؛ بناء وأشغال عمومية؛ تبريد وتكييف؛ محاسبة/تسيير؛ فلاحة؛ فندقة وإطعام. 6–10 تخصصات مقترحة؛ التسميات والأكواد الرسمية والإصدارات تتحدد من المراجع المحينة وما يوفره المستخدم. التعميم للمنهج لا لنتائج العينة.
 
 لكل تخصص: FICHEPAR، RAP، RC، PE، نسخة التمهين إن وجدت، RNFC، مخطط تجهيز وأدلة تطبيق/تقييم إن توفرت؛ إصدار، مصدر، نمط، تاريخ، مطابقة أصل، تناقضات.
+
+## R08 — تدقيق النسخ والاتساق
+97 صفحة حسب manifest؛ 4/4 بصمات الأصول الحضورية مطابقة؛ 23 وحدة (13 MQ و10 MC)، 2448h وحدات و612h تربص، 3060h إجمالا وفق التطبيع؛ 5 مهام،17 عملية،7 CP و10 CC. سبع حالات جودة بيانات موثقة سابقا ومراجعة نصيا؛ JSON observed_anomalies يغطي خمس حالات فقط. لا مصادقة رسمية على التطبيع. [تقرير R08](R08_PEDAGOGICAL_CORPUS_AUDIT.md).
