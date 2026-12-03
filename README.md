@@ -16,4 +16,4 @@ Institutional Reference Model for Vocational Education and Training
 
 المراجع المساندة: [MFEP_DZ](https://github.com/scientifica007/MFEP_DZ) و[Training_Programs](https://github.com/scientifica007/Training_Programs). هذه الوثائق البحثية لا تشكل نصوصا رسمية ولا شهادة مطابقة.
 
-آخر دراسة: [R11 — المرجعية القانونية للتمهين](research/R11_APPRENTICESHIP_REFERENCES.md).
+آخر دراسة: [R12 — التكوين المهني المتواصل ومدونات التكوين](research/R12_CONTINUING_TRAINING.md).
