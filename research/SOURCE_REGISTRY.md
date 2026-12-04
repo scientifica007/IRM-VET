@@ -55,3 +55,6 @@ R20: 7 ملفات raw جديدة (80/24/645/269/01/62/127)، SHA-256 مطابق 
 
 
 R21: Wartilani4 guide en arabe/pédagogie (63 عنصرا)، 53/61.htm 64/26 إحالة خام، استرجاع43/44 وGUIDE version française (AR)، منشور5 ودليل صيانة2007 من البحث. مجلد MAINTENANCE MECANIQUE 6 PDF و_vti_cnf، لا تنفيذ. 5 PDF و2 HTML SHA مطابق؛ مرفق127 قراءة2/2، لا نشر روابط خاصة. [R21](R21_PEDAGOGICAL_ENGINEERING_RESOURCES.md).
+
+
+R22: 10 PDF raw (6 ميكانيك2006،secourisme،3 أدلة2010/2018)، بصمات مطابقة، 713 صفحة؛ Wartilani2 manuels de gestion 71 عنصرا في الاستجابة، استقصاء موجه؛ مرفقات2004/2007/53/61 مراجعة، لا ادعاء مطابقة بصمات المرفقات. لا نشر الأصول أو الروابط الخاصة. [R22](R22_TARGETED_CORPUS_COMPLETION.md).
