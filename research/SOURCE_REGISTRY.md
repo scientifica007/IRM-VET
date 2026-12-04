@@ -72,3 +72,5 @@ R25: 3 أصول Drive (mfep185،4594،09-93 AR)، مرفق330/33، إعادة ف
 R26: arreté76 وcirculaire8 المحليان، convention type stage pratique.pdf raw 1196756 بايت، SHA e2cb73c84e948948e5aafb3c5a705b1f23293edeecb09a10d8ff9561ba0deef5. بحث أسماء Drive دون حسم دفتر76. لا نشر روابط خاصة. [R26](R26_PRACTICAL_TRAINING.md).
 
 R27: Wartilani MAJ2024/pédagogie وMAJ2026/pédagogie، 5 PDF raw و5/5 SHA مطابق للبيانات الوصفية، بصمات في التقرير؛ نسخة ثانية لتعديل2024 لها البصمة نفسها. JORADP عدد09/2018 FR ص18–20 و79/2026 AR/FR نصيا؛ طلب عرض الصفحات تعذر. لا روابط خاصة أو أصل منشور. [R27](R27_CERTIFICATION_EXAMINATION_MANAGEMENT.md).
+
+R28: الورتيلاني/Drive — bulletin officiel fp.pdf، 275531 بايت، SHA d38a124732904531a1a6a98c0e83e5a7471c7478b4c3f8dededc770d83f4711a، 2ص AR/FR، مقابل ج.ر23/1996 FR19 نصيا. XLS أكتوبر2024،34304 بايت، SHA cc0d8e41e869157e021a099ba70407e8e66d51b46a5024d0ac61e8940a56021e؛ raw مطابق لكن أداة قراءة xlsx لا تقرأ الصيغة الثنائية القديمة؛ لا نشر أو استنتاج. ج.ر27/1995 فهرس؛ موقع الوزارة مدونة2019؛ مستودع جامعة قالمة ملحق13 ص116 حالة محلية. لا روابط خاصة. [R28](R28_TRAINER_WORKLOAD.md).
