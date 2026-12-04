@@ -16,5 +16,5 @@ Institutional Reference Model for Vocational Education and Training
 
 المراجع المساندة: [MFEP_DZ](https://github.com/scientifica007/MFEP_DZ) و[Training_Programs](https://github.com/scientifica007/Training_Programs). هذه الوثائق البحثية لا تشكل نصوصا رسمية ولا شهادة مطابقة.
 
-آخر دراسة: [R22 — الاستكمال الموجه للمتن المرجعي](research/R22_TARGETED_CORPUS_COMPLETION.md).
+آخر دراسة: [R23 — تحقيق الاختصاصات التقنية والبيداغوجية للمعهد](research/R23_INSFP_FUNCTIONAL_REFERENCES.md).
 خطة الاسترجاع الموجه: [DOCUMENT_ACQUISITION_PLAN](research/DOCUMENT_ACQUISITION_PLAN.md).
