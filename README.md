@@ -16,5 +16,5 @@ Institutional Reference Model for Vocational Education and Training
 
 المراجع المساندة: [MFEP_DZ](https://github.com/scientifica007/MFEP_DZ) و[Training_Programs](https://github.com/scientifica007/Training_Programs). هذه الوثائق البحثية لا تشكل نصوصا رسمية ولا شهادة مطابقة.
 
-آخر دراسة: [R28 — الأحجام الساعية للمكونين واستغلال الموارد البشرية البيداغوجية](research/R28_TRAINER_WORKLOAD.md).
+آخر دراسة: [R29 — المصفوفات البيداغوجية ومخططات التجهيز](research/R29_PEDAGOGICAL_MATRICES_AND_EQUIPMENT.md).
 خطة الاسترجاع الموجه: [DOCUMENT_ACQUISITION_PLAN](research/DOCUMENT_ACQUISITION_PLAN.md).

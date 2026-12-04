@@ -74,3 +74,5 @@ R26: arreté76 وcirculaire8 المحليان، convention type stage pratique.p
 R27: Wartilani MAJ2024/pédagogie وMAJ2026/pédagogie، 5 PDF raw و5/5 SHA مطابق للبيانات الوصفية، بصمات في التقرير؛ نسخة ثانية لتعديل2024 لها البصمة نفسها. JORADP عدد09/2018 FR ص18–20 و79/2026 AR/FR نصيا؛ طلب عرض الصفحات تعذر. لا روابط خاصة أو أصل منشور. [R27](R27_CERTIFICATION_EXAMINATION_MANAGEMENT.md).
 
 R28: الورتيلاني/Drive — bulletin officiel fp.pdf، 275531 بايت، SHA d38a124732904531a1a6a98c0e83e5a7471c7478b4c3f8dededc770d83f4711a، 2ص AR/FR، مقابل ج.ر23/1996 FR19 نصيا. XLS أكتوبر2024،34304 بايت، SHA cc0d8e41e869157e021a099ba70407e8e66d51b46a5024d0ac61e8940a56021e؛ raw مطابق لكن أداة قراءة xlsx لا تقرأ الصيغة الثنائية القديمة؛ لا نشر أو استنتاج. ج.ر27/1995 فهرس؛ موقع الوزارة مدونة2019؛ مستودع جامعة قالمة ملحق13 ص116 حالة محلية. لا روابط خاصة. [R28](R28_TRAINER_WORKLOAD.md).
+
+R29: بحث Drive بأسماء matrice/مصفوف/equipement/تجهيز/inspection/évaluation وفحص 3 مجلدات حزم؛ 9 أصول PDF، SHA في التقرير، لا نشر روابط خاصة. JORADP11/2008 FR ص6 نصيا، طلب عرض تعذر؛ بحث عام عربي وفرنسي لم يحسم ملحق44 وم22/27. [R29](R29_PEDAGOGICAL_MATRICES_AND_EQUIPMENT.md).
