@@ -67,3 +67,6 @@ R24: Drive 5 PDF، charge horaire 6 عناصر؛ mfep185 و09-93 AR مرشحان
 
 
 R25: 3 أصول Drive (mfep185،4594،09-93 AR)، مرفق330/33، إعادة فتح35 المحلي، ج.ر66/2017 ومرجع إيضاحي2024. بحث35 لم يحسم النسخة المكملة، 67/1999 غير مطابق. لا نشر الروابط الخاصة أو الأصول. [R25](R25_HOURS_AND_TEACHER_QUALIFICATION.md).
+
+
+R26: arreté76 وcirculaire8 المحليان، convention type stage pratique.pdf raw 1196756 بايت، SHA e2cb73c84e948948e5aafb3c5a705b1f23293edeecb09a10d8ff9561ba0deef5. بحث أسماء Drive دون حسم دفتر76. لا نشر روابط خاصة. [R26](R26_PRACTICAL_TRAINING.md).
