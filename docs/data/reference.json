@@ -1,5 +1,5 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "documentVersion": "0.25",
   "date": "2026-12-05",
   "scope": "INSFP — أولوية BTS",
@@ -1007,5 +1007,785 @@
       "staffing"
     ],
     "policy": "المواءمة ليست مجرد توفر الموارد أو تنفيذ الأنشطة؛ لا تنقيط أو تجميع أو حكم مؤسسي أو قانوني. المقترحات ليست متطلبات وزارية."
+  },
+  "responsibilityModel": {
+    "version": "1.0.0",
+    "sourceRevision": "6abe16436d0a2030519f88d4f1f5ac5455829c5f",
+    "scope": "INSFP / IAA0713-2023 حضوري — استكشاف مرجعي ومحاكاة",
+    "assessmentEnabled": false,
+    "officialAssignment": null,
+    "persistence": false,
+    "roles": [
+      {
+        "id": "DIR",
+        "title": "مدير المعهد",
+        "kind": "office",
+        "scope": "INSFP",
+        "parent": null,
+        "appointmentRequired": true,
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "authorityStatus": "REFERENCE_LIMITED",
+        "caution": "قيادة وتنسيق وتنفيذ برنامج النشاط والتقرير السنوي؛ تلخيص R23."
+      },
+      {
+        "id": "IO",
+        "title": "المديرية الفرعية للإعلام والتوجيه والرقمنة والإدماج المهني",
+        "kind": "structure",
+        "scope": "المديرية الفرعية بصفتها هيكلًا",
+        "parent": "DIR",
+        "appointmentRequired": false,
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "authorityStatus": "REFERENCE_LIMITED",
+        "caution": "اختصاصات على مستوى المديرية الفرعية؛ لا توزيع تفصيلي تلقائي على المصالح."
+      },
+      {
+        "id": "ST",
+        "title": "المديرية الفرعية للدراسات والتربصات",
+        "kind": "structure",
+        "scope": "المديرية الفرعية بصفتها هيكلًا",
+        "parent": "DIR",
+        "appointmentRequired": false,
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "authorityStatus": "REFERENCE_LIMITED",
+        "caution": "التخطيط الحضوري والمتابعة التقنية والبيداغوجية والمساهمة في الهندسة والتوثيق."
+      },
+      {
+        "id": "AC",
+        "title": "المديرية الفرعية للتمهين والتكوين المهني المتواصل",
+        "kind": "structure",
+        "scope": "المديرية الفرعية بصفتها هيكلًا",
+        "parent": "DIR",
+        "appointmentRequired": false,
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "authorityStatus": "REFERENCE_LIMITED",
+        "caution": "التمهين والمتواصل والشراكة؛ التنصيب بالتنسيق."
+      },
+      {
+        "id": "AF",
+        "title": "المديرية الفرعية للإدارة والمالية",
+        "kind": "structure",
+        "scope": "المديرية الفرعية بصفتها هيكلًا",
+        "parent": "DIR",
+        "appointmentRequired": false,
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "authorityStatus": "REFERENCE_LIMITED",
+        "caution": "نطاق محدود إلى الموارد والتجهيز والصيانة وظروف التكوين؛ لا تقييم مالي شامل."
+      },
+      {
+        "id": "IO1",
+        "title": "مصلحة الإعلام والتوجيه والرقمنة",
+        "kind": "service",
+        "scope": "تسمية تنظيمية؛ لا إسناد اختصاص مستقل",
+        "parent": "IO",
+        "appointmentRequired": true,
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "authorityStatus": "NAME_ONLY",
+        "caution": "تسمية وصفية من R23؛ الاختصاص التفصيلي للمصلحة غير مثبت."
+      },
+      {
+        "id": "IO2",
+        "title": "مصلحة المراقبة العامة والمرافقة والمساعدة على الإدماج المهني",
+        "kind": "service",
+        "scope": "تسمية تنظيمية؛ لا إسناد اختصاص مستقل",
+        "parent": "IO",
+        "appointmentRequired": true,
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "authorityStatus": "NAME_ONLY",
+        "caution": "تسمية وصفية من R23؛ الاختصاص التفصيلي للمصلحة غير مثبت."
+      },
+      {
+        "id": "ST1",
+        "title": "مصلحة تنظيم ومتابعة التكوين الحضوري والتربصات التطبيقية في الوسط المهني",
+        "kind": "service",
+        "scope": "تسمية تنظيمية؛ لا إسناد اختصاص مستقل",
+        "parent": "ST",
+        "appointmentRequired": true,
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "authorityStatus": "NAME_ONLY",
+        "caution": "تسمية وصفية من R23؛ الاختصاص التفصيلي للمصلحة غير مثبت."
+      },
+      {
+        "id": "ST2",
+        "title": "مصلحة التوثيق والدعائم البيداغوجية",
+        "kind": "service",
+        "scope": "تسمية تنظيمية؛ لا إسناد اختصاص مستقل",
+        "parent": "ST",
+        "appointmentRequired": true,
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "authorityStatus": "NAME_ONLY",
+        "caution": "تسمية وصفية من R23؛ الاختصاص التفصيلي للمصلحة غير مثبت."
+      },
+      {
+        "id": "AC1",
+        "title": "مصلحة التمهين",
+        "kind": "service",
+        "scope": "تسمية تنظيمية؛ لا إسناد اختصاص مستقل",
+        "parent": "AC",
+        "appointmentRequired": true,
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "authorityStatus": "NAME_ONLY",
+        "caution": "تسمية وصفية من R23؛ الاختصاص التفصيلي للمصلحة غير مثبت."
+      },
+      {
+        "id": "AC2",
+        "title": "مصلحة التكوين المهني المتواصل والشراكة",
+        "kind": "service",
+        "scope": "تسمية تنظيمية؛ لا إسناد اختصاص مستقل",
+        "parent": "AC",
+        "appointmentRequired": true,
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "authorityStatus": "NAME_ONLY",
+        "caution": "تسمية وصفية من R23؛ الاختصاص التفصيلي للمصلحة غير مثبت."
+      },
+      {
+        "id": "AF1",
+        "title": "مصلحة المستخدمون والتكوين",
+        "kind": "service",
+        "scope": "تسمية تنظيمية؛ لا إسناد اختصاص مستقل",
+        "parent": "AF",
+        "appointmentRequired": true,
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "authorityStatus": "NAME_ONLY",
+        "caution": "تسمية وصفية من R23؛ الاختصاص التفصيلي للمصلحة غير مثبت."
+      },
+      {
+        "id": "AF2",
+        "title": "مصلحة الميزانية والمحاسبة",
+        "kind": "service",
+        "scope": "تسمية تنظيمية؛ لا إسناد اختصاص مستقل",
+        "parent": "AF",
+        "appointmentRequired": true,
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "authorityStatus": "NAME_ONLY",
+        "caution": "تسمية وصفية من R23؛ الاختصاص التفصيلي للمصلحة غير مثبت."
+      },
+      {
+        "id": "AF3",
+        "title": "مصلحة المقتصدية والوسائل العامة والأرشيف",
+        "kind": "service",
+        "scope": "تسمية تنظيمية؛ لا إسناد اختصاص مستقل",
+        "parent": "AF",
+        "appointmentRequired": true,
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "authorityStatus": "NAME_ONLY",
+        "caution": "تسمية وصفية من R23؛ الاختصاص التفصيلي للمصلحة غير مثبت."
+      },
+      {
+        "id": "PFP",
+        "title": "أستاذ التكوين المهني",
+        "kind": "grade",
+        "scope": "حسب الرتبة والتخصص والتكليف الفعلي؛ لا افتراض إسناده إلى BTS",
+        "parent": null,
+        "appointmentRequired": true,
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R24_INSFP_PEDAGOGICAL_PERSONNEL.md",
+        "authorityStatus": "REFERENCE_LIMITED",
+        "caution": "09-93 م6/8/28؛ توزيع ساعات التدريس الفردي غير محسوم."
+      },
+      {
+        "id": "PS1",
+        "title": "الأستاذ المتخصص في التكوين والتعليم المهنيين — الرتبة الأولى",
+        "kind": "grade",
+        "scope": "حسب الرتبة والتخصص والتكليف",
+        "parent": null,
+        "appointmentRequired": true,
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R24_INSFP_PEDAGOGICAL_PERSONNEL.md",
+        "authorityStatus": "REFERENCE_LIMITED",
+        "caution": "09-93 م6/8/32؛ لا تعيين أو عدد ساعات فردي مفترض."
+      },
+      {
+        "id": "PS2",
+        "title": "الأستاذ المتخصص في التكوين والتعليم المهنيين — الرتبة الثانية",
+        "kind": "grade",
+        "scope": "حسب الرتبة والتخصص والتكليف",
+        "parent": null,
+        "appointmentRequired": true,
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R24_INSFP_PEDAGOGICAL_PERSONNEL.md",
+        "authorityStatus": "REFERENCE_LIMITED",
+        "caution": "09-93 م6/8/33؛ تمييز المهام الإضافية للرتبة الثانية."
+      },
+      {
+        "id": "COORD",
+        "title": "الأستاذ المتخصص المنسق",
+        "kind": "conditional-office",
+        "scope": "عند ثبوت المنصب والتعيين والشعبة المعنية",
+        "parent": null,
+        "appointmentRequired": true,
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R25_HOURS_AND_TEACHER_QUALIFICATION.md",
+        "authorityStatus": "REFERENCE_LIMITED",
+        "caution": "09-93 م112–116/119؛ لا مساواة برئيس مصلحة؛ لا افتراض وجود المنصب."
+      },
+      {
+        "id": "ATP",
+        "title": "المساعد التقني والبيداغوجي (ATP)",
+        "kind": "conditional-grade",
+        "scope": "عند وجود شاغل معني قانونًا",
+        "parent": null,
+        "appointmentRequired": true,
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R24_INSFP_PEDAGOGICAL_PERSONNEL.md",
+        "authorityStatus": "REFERENCE_LIMITED",
+        "caution": "09-93 م65/67؛ الرتبة آيلة للزوال؛ لا افتراض وجوب استحداثها."
+      },
+      {
+        "id": "PC",
+        "title": "المجلس البيداغوجي",
+        "kind": "advisory-body",
+        "scope": "إبداء الرأي في حدود اختصاصه",
+        "parent": null,
+        "appointmentRequired": true,
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "authorityStatus": "REFERENCE_LIMITED",
+        "caution": "12-125 م20–23؛ تعيين وتشكيل يحتاجان إلى سند؛ هوية نائب المدير المذكور بالمادة20 بعد تنظيم2023 غير محسومة؛ لا سلطة مصادقة على البرامج."
+      },
+      {
+        "id": "HOST",
+        "title": "المؤسسة المستقبلة والوصي في الوسط المهني",
+        "kind": "external-partner",
+        "scope": "التربص الحضوري وفق الاتفاقية والتكليف المتحققين",
+        "parent": null,
+        "appointmentRequired": true,
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R26_PRACTICAL_TRAINING.md",
+        "authorityStatus": "HISTORICAL_CONDITIONAL",
+        "caution": "76/008 لسنة2001 والاتفاقية النموذجية المرشحة؛ السريان والهوية التطبيقية غير محسومين؛ لا خلط بالتمهين."
+      }
+    ],
+    "mandates": [
+      {
+        "id": "M01",
+        "role": "DIR",
+        "ref": "DE-2012-125",
+        "articles": "19",
+        "summary": "برنامج النشاط وتنفيذه والتقرير السنوي، الاجتماعات والنظام الداخلي.",
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "limit": "مسؤولية قيادة عامة؛ لا مسؤولية شخصية تلقائية عن كل هدف.",
+        "finalApproval": false
+      },
+      {
+        "id": "M02",
+        "role": "IO",
+        "ref": "AIM-2023-01-29",
+        "articles": "3",
+        "summary": "الإعلام والتوجيه والإدماج؛ التنصيب بالتنسيق.",
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "limit": "اختصاص الهيكل؛ لا نقل تلقائي إلى كل رئيس مصلحة.",
+        "finalApproval": false
+      },
+      {
+        "id": "M03",
+        "role": "ST",
+        "ref": "AIM-2023-01-29",
+        "articles": "4",
+        "summary": "التخطيط والتنظيم الحضوري والمتابعة التقنية والبيداغوجية للأساتذة.",
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "limit": "لا تعميم على التمهين أو توزيع المهام الفردية.",
+        "finalApproval": false
+      },
+      {
+        "id": "M04",
+        "role": "ST",
+        "ref": "AIM-2023-01-29",
+        "articles": "4",
+        "summary": "المساهمة في الهندسة البيداغوجية وإعداد الدعائم والتوثيق.",
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "limit": "لا سلطة مستقلة لاعتماد أو تعديل البرنامج.",
+        "finalApproval": false
+      },
+      {
+        "id": "M05",
+        "role": "ST",
+        "ref": "AIM-2023-01-29",
+        "articles": "4",
+        "summary": "تنظيم ومتابعة التربصات الحضورية وتنظيم وسير الامتحانات ومتابعة رقمنة الشهادات.",
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "limit": "تفاصيل التقييم والإشهاد حسب النصوص الخاصة؛ لا تفويض شخصي.",
+        "finalApproval": false
+      },
+      {
+        "id": "M06",
+        "role": "AC",
+        "ref": "AIM-2023-01-29",
+        "articles": "5",
+        "summary": "تنظيم التمهين والتكوين المتواصل والشراكة؛ البحث عن المناصب والتنصيب بالتنسيق.",
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "limit": "خارج إسقاط IAA0713 الحضوري في هذه النسخة.",
+        "finalApproval": false
+      },
+      {
+        "id": "M07",
+        "role": "AF",
+        "ref": "AIM-2023-01-29",
+        "articles": "6",
+        "summary": "تكوين المستخدمين وتحسين تأهيلهم والموارد والصيانة ضمن اختصاص الهيكل.",
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "limit": "تقاطعات بيداغوجية فقط؛ لا تقييم مالي أو تحميل مسؤولية رئيس مصلحة بعينه.",
+        "finalApproval": false
+      },
+      {
+        "id": "M08",
+        "role": "PFP",
+        "ref": "DE-2009-093",
+        "articles": "6، 8، 28",
+        "summary": "التدريس والتحضير والتصحيح والمتابعة والمشاركة في الاجتماعات والصيانة وفق الرتبة.",
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R24_INSFP_PEDAGOGICAL_PERSONNEL.md",
+        "limit": "لا افتراض أهلية تكليف BTS أو مقدار ساعات فردي.",
+        "finalApproval": false
+      },
+      {
+        "id": "M09",
+        "role": "PS1",
+        "ref": "DE-2009-093",
+        "articles": "6، 8، 32",
+        "summary": "التكوين والتحضير والتقييم والمتابعة والتأطير والمشاركة في البرامج والبحث وفق الرتبة.",
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R25_HOURS_AND_TEACHER_QUALIFICATION.md",
+        "limit": "التكليف والتخصص وتوزيع العبء تحتاج سندًا.",
+        "finalApproval": false
+      },
+      {
+        "id": "M10",
+        "role": "PS2",
+        "ref": "DE-2009-093",
+        "articles": "6، 8، 33",
+        "summary": "مهام التكوين والتقييم والمتابعة والتأطير وتكوين مستخدمي التأطير والأساتذة المعنيين والهندسة والبحث وفق الرتبة.",
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R25_HOURS_AND_TEACHER_QUALIFICATION.md",
+        "limit": "التكليف والتخصص وتوزيع العبء تحتاج سندًا.",
+        "finalApproval": false
+      },
+      {
+        "id": "M11",
+        "role": "COORD",
+        "ref": "DE-2009-093",
+        "articles": "112–116،119",
+        "summary": "التنسيق التقني والبيداغوجي للتعليم والأنشطة في الشعبة.",
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R25_HOURS_AND_TEACHER_QUALIFICATION.md",
+        "limit": "مشروط بثبوت المنصب والتعيين؛ لا سلطة رئيس مصلحة مفترضة.",
+        "finalApproval": false
+      },
+      {
+        "id": "M12",
+        "role": "ATP",
+        "ref": "DE-2009-093",
+        "articles": "65،67",
+        "summary": "الدعم التقني والدعائم والتجهيزات.",
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R24_INSFP_PEDAGOGICAL_PERSONNEL.md",
+        "limit": "الرتبة آيلة للزوال؛ لا افتراض وجوب وجودها.",
+        "finalApproval": false
+      },
+      {
+        "id": "M13",
+        "role": "PC",
+        "ref": "DE-2012-125",
+        "articles": "20–23",
+        "summary": "هيئة إبداء الرأي في حدود الاختصاص.",
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+        "limit": "لا مصادقة مستقلة على البرامج ولا نقل اختصاص مجلس التوجيه.",
+        "finalApproval": false
+      },
+      {
+        "id": "M14",
+        "role": "HOST",
+        "ref": "A-2001-76",
+        "articles": "4–5",
+        "summary": "متابعة وتقييم نشاطات التربص بالاشتراك مع الفريق وفق المرجع التاريخي.",
+        "source": "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R26_PRACTICAL_TRAINING.md",
+        "limit": "لا اعتماد سريان أو سلم تحويل أو اختصاص شخصي قبل تحقيق الاتفاقية والنصوص اللاحقة.",
+        "finalApproval": false
+      }
+    ],
+    "processes": [
+      {
+        "id": "P01",
+        "title": "قيادة التخطيط ومراجعة النتائج",
+        "dimensions": [],
+        "links": [
+          {
+            "mandate": "M01",
+            "relation": "قيادة وتنسيق",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M13",
+            "relation": "إبداء رأي محتمل",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          }
+        ],
+        "evidence": "برنامج النشاط والتقرير السنوي؛ محاضر وآراء في حدود الاختصاص.",
+        "limit": "لا يُستنتج من عدم تحقق هدف فردي إخفاق المدير أو المجلس.",
+        "action": "تحقق من نطاق القرار ومسار المتابعة؛ لا تنسب سببًا قبل الاستقصاء.",
+        "mode": "INSTITUTIONAL_OR_RESIDENTIAL"
+      },
+      {
+        "id": "P02",
+        "title": "تحديد البرنامج والأهداف القابلة للتطبيق",
+        "dimensions": [
+          "content"
+        ],
+        "links": [
+          {
+            "mandate": "M04",
+            "relation": "مساهمة في الهندسة والتوثيق",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M09",
+            "relation": "مساهمة بيداغوجية مشروطة بالتكليف",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M10",
+            "relation": "مساهمة بيداغوجية مشروطة بالتكليف",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          }
+        ],
+        "evidence": "النسخة المعتمدة للبرنامج، سند الانطباق، تحضير الأستاذ.",
+        "limit": "لا سلطة محلية لتعديل أهداف البرنامج؛ MC3 نقص مرجعي.",
+        "action": "استرجع النص والبرنامج وقرار المصادقة، وميّز نقص المصدر عن نقص التنفيذ.",
+        "mode": "INSTITUTIONAL_OR_RESIDENTIAL"
+      },
+      {
+        "id": "P03",
+        "title": "تنظيم التكوين الحضوري وتوزيع الزمن",
+        "dimensions": [
+          "time"
+        ],
+        "links": [
+          {
+            "mandate": "M03",
+            "relation": "تنظيم ومتابعة",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M09",
+            "relation": "تنفيذ مشروط بالتكليف",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M10",
+            "relation": "تنفيذ مشروط بالتكليف",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M11",
+            "relation": "تنسيق مشروط بالتعيين",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          }
+        ],
+        "evidence": "توزيع الوحدات والتوقيت، سند التكليف، سجل إنجاز وممارسة.",
+        "limit": "GAP-025 وملحق44؛ لا مقدار فردي أو توزيع إلزامي مستنتج.",
+        "action": "قابل البرنامج بالتوقيت والممارسة وحدد العائق قبل المعالجة.",
+        "mode": "INSTITUTIONAL_OR_RESIDENTIAL"
+      },
+      {
+        "id": "P04",
+        "title": "تصميم وتنفيذ الأنشطة والطرائق",
+        "dimensions": [
+          "activities",
+          "methods"
+        ],
+        "links": [
+          {
+            "mandate": "M09",
+            "relation": "تحضير وتنفيذ وفق الرتبة",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M10",
+            "relation": "تحضير وتنفيذ وفق الرتبة",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M03",
+            "relation": "متابعة تقنية وبيداغوجية",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M11",
+            "relation": "تنسيق مشروط بالتعيين",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          }
+        ],
+        "evidence": "تحضير الدرس، ملاحظة النشاط، أدلة ممارسة المتكون والتغذية الراجعة.",
+        "limit": "GP غير متحقق؛ لا فرض طريقة واحدة أو إسناد فعلي دون تكليف.",
+        "action": "افحص مناسبة النشاط للسلوك المنتظر وظروف تنفيذه.",
+        "mode": "INSTITUTIONAL_OR_RESIDENTIAL"
+      },
+      {
+        "id": "P05",
+        "title": "توفير شروط الإنجاز واستعمال الموارد",
+        "dimensions": [
+          "resources"
+        ],
+        "links": [
+          {
+            "mandate": "M07",
+            "relation": "موارد وصيانة في نطاق الهيكل",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M03",
+            "relation": "متابعة ظروف التكوين",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M09",
+            "relation": "استعمال ومشاركة في الصيانة وفق الرتبة",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M10",
+            "relation": "استعمال ومشاركة في الصيانة وفق الرتبة",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M12",
+            "relation": "دعم تقني عند الانطباق",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          }
+        ],
+        "evidence": "مخطط تجهيز متحقق، جرد وظيفي، حالة التشغيل، طلبات ومتابعة الصيانة.",
+        "limit": "PEq وملحق44 غير متحققين؛ لا كمية أو مسؤول شراء بعينه مفترضة.",
+        "action": "فرق بين غياب المورد، تعطله، عدم إتاحته وعدم استغلاله.",
+        "mode": "INSTITUTIONAL_OR_RESIDENTIAL"
+      },
+      {
+        "id": "P06",
+        "title": "تقييم الأداء وجمع أدلة تحقق الأهداف",
+        "dimensions": [
+          "assessment"
+        ],
+        "links": [
+          {
+            "mandate": "M09",
+            "relation": "تقييم ضمن مهام الرتبة",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M10",
+            "relation": "تقييم ضمن مهام الرتبة",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M05",
+            "relation": "تنظيم الامتحانات في نطاق الهيكل",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M03",
+            "relation": "متابعة بيداغوجية",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          }
+        ],
+        "evidence": "وضعية تقييم، أداة، معايير PE/RC، عينة أداء موثقة.",
+        "limit": "GE غير متحقق؛ لا اعتماد علامة أو عتبة أو مسؤولية إشهاد فردية.",
+        "action": "تحقق من صدق الأداة وشروط التقييم قبل تفسير نتيجة الأداء.",
+        "mode": "INSTITUTIONAL_OR_RESIDENTIAL"
+      },
+      {
+        "id": "P07",
+        "title": "تنظيم ومتابعة التربص التطبيقي",
+        "dimensions": [
+          "stage"
+        ],
+        "links": [
+          {
+            "mandate": "M05",
+            "relation": "تنظيم ومتابعة حضوري",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M09",
+            "relation": "مرافقة ومتابعة وفق التكليف",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M10",
+            "relation": "مرافقة ومتابعة وفق التكليف",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M14",
+            "relation": "مساهمة خارجية مشروطة",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          }
+        ],
+        "evidence": "اتفاقية وتكليف وأهداف تربص ومتابعة وتقييم في الوسط المهني.",
+        "limit": "نواقص R26 وسريان النصوص؛ لا مساواة بالتربص في التمهين.",
+        "action": "تحقق من الاتفاقية والتكليف ومناسبة المهام للأهداف.",
+        "mode": "RESIDENTIAL"
+      },
+      {
+        "id": "P08",
+        "title": "التأطير وتطوير كفاءات المكونين",
+        "dimensions": [
+          "staffing"
+        ],
+        "links": [
+          {
+            "mandate": "M03",
+            "relation": "متابعة بيداغوجية",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M07",
+            "relation": "تحسين تأهيل المستخدمين",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M09",
+            "relation": "تأطير وفق الرتبة",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M10",
+            "relation": "تكوين وتأطير وفق الرتبة",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M11",
+            "relation": "تنسيق عند التعيين",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          }
+        ],
+        "evidence": "التخصص والمؤهل والتكليف، مخطط تحسين التأهيل، ملاحظة الممارسة.",
+        "limit": "لا نسب تأطير أو تكليف تلقائي أو تعميم أهلية من الرتبة.",
+        "action": "حدد الحاجة للتأطير والتكوين وفق أدلة ميدانية وسند منطبق.",
+        "mode": "INSTITUTIONAL_OR_RESIDENTIAL"
+      },
+      {
+        "id": "P09",
+        "title": "الإعلام والتوجيه ومرافقة المسار",
+        "dimensions": [],
+        "links": [
+          {
+            "mandate": "M02",
+            "relation": "اختصاص هيكل التوجيه",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M03",
+            "relation": "تنسيق وظيفي مقترح مع الحضوري",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          }
+        ],
+        "evidence": "وثائق التوجيه ومتابعة المسار دون بيانات شخصية في التطبيق.",
+        "limit": "لا إسناد تلقائي إلى مصلحة؛ التنصيب اختصاص مشترك حسب النص.",
+        "action": "تحقق من توزيع الاختصاصات والأدلة في حدود النصوص.",
+        "mode": "INSTITUTIONAL_OR_RESIDENTIAL"
+      },
+      {
+        "id": "P10",
+        "title": "تحليل الفجوات والتحسين المؤسسي",
+        "dimensions": [
+          "content",
+          "activities",
+          "methods",
+          "resources",
+          "time",
+          "assessment",
+          "stage",
+          "staffing"
+        ],
+        "links": [
+          {
+            "mandate": "M01",
+            "relation": "قيادة عامة",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M03",
+            "relation": "متابعة تقنية وبيداغوجية",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M13",
+            "relation": "رأي استشاري",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M04",
+            "relation": "مساهمة في تطوير الدعائم",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          }
+        ],
+        "evidence": "أدلة الفجوة، محاضر المتابعة، خطة معالجة وإعادة تحقق.",
+        "limit": "08-07 م22: كيفيات ومعايير التقويم غير متحققة؛ لا مسؤولية أو سبب آلي.",
+        "action": "حدد السبب المحتمل واختبره؛ وثق المعالجة وأعد القياس دون تنقيط.",
+        "mode": "INSTITUTIONAL_OR_RESIDENTIAL"
+      },
+      {
+        "id": "P11",
+        "title": "تنظيم التمهين والمتواصل والشراكة",
+        "dimensions": [],
+        "links": [
+          {
+            "mandate": "M06",
+            "relation": "اختصاص الهيكل",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          },
+          {
+            "mandate": "M02",
+            "relation": "تنسيق في التنصيب",
+            "kind": "PROJECT_CANDIDATE",
+            "assignment": null
+          }
+        ],
+        "evidence": "النصوص الخاصة بالنمط والتكليف ووثائق الشراكة.",
+        "limit": "مسار مؤسسي عام؛ لا يُسقط على IAA0713 الحضوري.",
+        "action": "اعزل النمط واستكمل شروط انطباقه قبل أي تقييم.",
+        "mode": "OTHER_MODES"
+      }
+    ],
+    "sourcePolicy": "تلخيص تقارير R23–R29 المثبتة في المشروع؛ لا قراءة جديدة للأصول أو حسم السريان. الروابط بين العمليات والأدوار ترشيحات بحثية لا تفويض أو تكليف أو إدانة.",
+    "sources": [
+      "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+      "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R24_INSFP_PEDAGOGICAL_PERSONNEL.md",
+      "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R25_HOURS_AND_TEACHER_QUALIFICATION.md",
+      "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R26_PRACTICAL_TRAINING.md",
+      "https://github.com/scientifica007/IRM-VET/blob/6abe16436d0a2030519f88d4f1f5ac5455829c5f/research/R29_PEDAGOGICAL_MATRICES_AND_EQUIPMENT.md"
+    ],
+    "gaps": [
+      "GAP-025: توزيع الحجم الساعي الفردي",
+      "GAP-029: كيفيات ومعايير تقويم المؤسسة",
+      "GAP-030: مدونات التجهيز",
+      "ملحق44: المصفوفات",
+      "الاختصاص التفصيلي للمصالح ورؤسائها والتكليفات الفردية",
+      "تشكيل المجلس البيداغوجي المعاصر وتفسير م20"
+    ]
   }
 }
