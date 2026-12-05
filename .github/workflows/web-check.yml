@@ -1,0 +1,19 @@
+name: IRM-VET web checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check docs/app.js
+      - run: node --test tests/web-data.test.cjs
+      - run: |
+          python3 -m http.server 8000 --directory docs > /tmp/irm-web.log 2>&1 &
+          for i in {1..10}; do curl -fsS http://localhost:8000/ && break; sleep 1; done
+          curl -fsS http://localhost:8000/data/reference.json > /tmp/irm-reference.json
+          cmp docs/data/reference.json /tmp/irm-reference.json

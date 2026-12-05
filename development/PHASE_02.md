@@ -1,0 +1,11 @@
+# Phase 02 — Incremental Development & Reference Integration
+2026-12-05 — D-013, user authorization. Baseline abee6db5c86eadcf3d659630747693f72da06cc0, R29, documentary v0.25. Retain 148 corpus records, 45 GAP, D6=0. Supersede D-004 only as sequencing restriction; D-012 remains in force. No R30 required before coding.
+
+## Web v0.1.0
+Static no-build HTML/CSS/JS + JSON, Arabic RTL; public reference only; no individual data, no scoring or assessment. 22-text candidate launch pack, first four foundational, R23 organization (4 subdirectorates, 9 services), 12 exploratory functional maps, R29 sample program metadata, RNFC guide and Archivist link. No new D6; no official translation claim; no automatic legal decisions or individual teaching loads. Source report links pinned. Reference data keys not corpus IDs. No private archive links or documents published.
+
+## Access and limits
+RNFC root direct opening failed; indexed French home, official guide and About pages accessible via search; sector/domain/subdomain/specialty/block/competence taxonomy documented. Site counters differ by page/language and from independently reported Archivist inventory, not imported. Read-only Archivist README confirms pilot snapshot, no claim complete archive. Google Drive archive metadata/list returned HTTP 400; previous archive evidence retained but no fresh access verification. R23/R10/R24/R29 plus selected corpus/verification sections consulted, not new complete legal review. No changes to reference repos or Drive.
+
+## Verification and release
+Data invariants and JS syntax checks supplied in tests/web-data.test.cjs and web-check workflow; do not claim CI or browser tests before actual results. Pages branch main /docs needs configuration if not already enabled. Next: actual browser checks desktop/mobile, publish, then Web v0.2.0 responsibilities/councils and evidence-backed cards. Assessment engine deliberately disabled pending criteria/applicability. Preserve both axes independently.

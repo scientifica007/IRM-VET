@@ -1,0 +1,720 @@
+{
+  "version": "0.1.0",
+  "documentVersion": "0.25",
+  "date": "2026-12-05",
+  "scope": "INSFP — أولوية BTS",
+  "historicalBaseline": {
+    "records": 148,
+    "gaps": 45,
+    "D6": 0
+  },
+  "refs": [
+    {
+      "id": "LAW-2008-007",
+      "number": "08-07",
+      "title": "القانون التوجيهي للتكوين والتعليم المهنيين",
+      "type": "قانون",
+      "rank": 2,
+      "date": "2008-02-23",
+      "priority": "تأسيسي فوري",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R10_ORIENTATION_LAW_DEPENDENCIES.md",
+      "source": "https://www.joradp.dz/FTP/jo-francais/2008/F2008011.pdf",
+      "verification": "قراءة نصية FR ونسخ مهيكلة؛ السريان غير محسوم",
+      "finalApproval": false
+    },
+    {
+      "id": "DE-2012-125",
+      "number": "12-125",
+      "title": "القانون الأساسي النموذجي للمعاهد الوطنية المتخصصة",
+      "type": "مرسوم تنفيذي",
+      "rank": 3,
+      "date": "2012-03-19",
+      "priority": "تأسيسي فوري",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+      "source": "https://www.joradp.dz/FTP/JO-FRANCAIS/2012/F2012017.pdf",
+      "verification": "مرجع عمل؛ قرائن استمرار الاستناد 2026؛ لا D5",
+      "finalApproval": false
+    },
+    {
+      "id": "AIM-2023-01-29",
+      "number": "29 جانفي 2023",
+      "title": "التنظيم الداخلي للمعهد",
+      "type": "قرار وزاري مشترك",
+      "rank": 4,
+      "date": "2023-01-29",
+      "priority": "تأسيسي فوري",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+      "source": "https://www.joradp.dz/FTP/jo-francais/2023/F2023013.pdf",
+      "verification": "م1–7 FR؛ عرض جزئي؛ لا مطابقة حرفية AR ولا D5",
+      "finalApproval": false
+    },
+    {
+      "id": "DE-2009-093",
+      "number": "09-93",
+      "title": "القانون الأساسي للأسلاك الخاصة",
+      "type": "مرسوم تنفيذي",
+      "rank": 3,
+      "date": "2009-02-22",
+      "priority": "تأسيسي فوري",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R24_INSFP_PEDAGOGICAL_PERSONNEL.md",
+      "source": "https://www.joradp.dz/FTP/jo-francais/2009/F2009013.pdf",
+      "verification": "مراجعة مواد مختارة؛ R25؛ توزيع العبء الفردي مفتوح",
+      "finalApproval": false
+    },
+    {
+      "id": "A-2023-123",
+      "number": "123",
+      "title": "النظام الداخلي الإطار",
+      "type": "قرار وزاري",
+      "rank": 5,
+      "date": "2023-05-22",
+      "priority": "تأسيسي",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R17_FRAMEWORK_INTERNAL_REGULATIONS.md",
+      "source": null,
+      "verification": "قراءة كاملة AR/FR؛ فروق ونشرة وسريان مفتوحة",
+      "finalApproval": false
+    },
+    {
+      "id": "DE-2016-282",
+      "number": "16-282",
+      "title": "التكوين المهني الأولي والشهادات",
+      "type": "مرسوم تنفيذي",
+      "rank": 3,
+      "date": "2016-11-02",
+      "priority": "تأسيسي",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R13_INITIAL_TRAINING_CERTIFICATION.md",
+      "source": null,
+      "verification": "تحقق جزئي؛ تطبيقات الإشهاد",
+      "finalApproval": false
+    },
+    {
+      "id": "LAW-2018-010",
+      "number": "18-10",
+      "title": "القواعد المطبقة في مجال التمهين",
+      "type": "قانون",
+      "rank": 2,
+      "date": "2018-06-10",
+      "priority": "تأسيسي",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R11_APPRENTICESHIP_REFERENCES.md",
+      "source": null,
+      "verification": "قراءة جزئية FR؛ تبعيات تطبيقية",
+      "finalApproval": false
+    },
+    {
+      "id": "DE-2024-074",
+      "number": "24-74",
+      "title": "التكوين المهني المتواصل وتتويجه",
+      "type": "مرسوم تنفيذي",
+      "rank": 3,
+      "date": "2024-02-08",
+      "priority": "تأسيسي",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R12_CONTINUING_TRAINING.md",
+      "source": null,
+      "verification": "FR 3/3 عرض؛ نصوص تطبيقية مفتوحة",
+      "finalApproval": false
+    },
+    {
+      "id": "AIM-2023-11-19",
+      "number": "19 نوفمبر 2023",
+      "title": "تصنيف المعهد والمناصب العليا",
+      "type": "قرار وزاري مشترك",
+      "rank": 4,
+      "date": "2023-11-19",
+      "priority": "تشغيلي",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R23_INSFP_FUNCTIONAL_REFERENCES.md",
+      "source": null,
+      "verification": "إلغاء تصنيف 2013؛ شروط المناصب تحتاج مطابقة",
+      "finalApproval": false
+    },
+    {
+      "id": "A-2026-230",
+      "number": "230",
+      "title": "المرجع الوطني للتكوينات والكفاءات",
+      "type": "قرار وزاري",
+      "rank": 5,
+      "date": "2026-06-18",
+      "priority": "تشغيلي",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R15_WARTILANI_RNFC_ACQUISITION.md",
+      "source": null,
+      "verification": "قراءة 4/4؛ تحفظات الاختصاص والمصادقة والنشر والانتقال",
+      "finalApproval": false
+    },
+    {
+      "id": "A-2026-207",
+      "number": "207",
+      "title": "الإعلام والتسجيل والتوجيه والتقييم والإدماج",
+      "type": "قرار وزاري",
+      "rank": 5,
+      "date": "2026-05-26",
+      "priority": "تشغيلي",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R18_ORIENTATION_INTEGRATION.md",
+      "source": null,
+      "verification": "متن B كامل؛ آجال وعلاقات مع 123 تحتاج حسم",
+      "finalApproval": false
+    },
+    {
+      "id": "A-2026-206",
+      "number": "206",
+      "title": "رزنامة 2026–2027",
+      "type": "قرار وزاري",
+      "rank": 5,
+      "date": "2026-05-25",
+      "priority": "تشغيلي",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R19_PEDAGOGICAL_ASSESSMENT.md",
+      "source": null,
+      "verification": "6/6؛ نطاق السنة التكوينية المحددة",
+      "finalApproval": false
+    },
+    {
+      "id": "A-2001-02",
+      "number": "02/2001",
+      "title": "تقييم وتتويج تكوين التقنيين السامين",
+      "type": "قرار وزاري",
+      "rank": 5,
+      "date": "2001-01-03",
+      "priority": "تشغيلي",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R19_PEDAGOGICAL_ASSESSMENT.md",
+      "source": null,
+      "verification": "يقرأ مع 197؛ صيغة المعدل غير محسومة",
+      "finalApproval": false
+    },
+    {
+      "id": "A-2023-197",
+      "number": "197",
+      "title": "تعديل وتتميم القرار 02/2001",
+      "type": "قرار وزاري",
+      "rank": 5,
+      "date": "2023-10-10",
+      "priority": "تشغيلي",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R19_PEDAGOGICAL_ASSESSMENT.md",
+      "source": null,
+      "verification": "قراءة 4/4؛ لا صيغة آلية",
+      "finalApproval": false
+    },
+    {
+      "id": "A-2023-81",
+      "number": "81",
+      "title": "تنظيم وتقييم وتتويج التمهين مستوى 5",
+      "type": "قرار وزاري",
+      "rank": 5,
+      "date": "2023-03-14",
+      "priority": "تشغيلي",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R20_APPRENTICESHIP_CONTINUING.md",
+      "source": null,
+      "verification": "متن AR؛ تباينات م7/16/18؛ يقرأ مع 25",
+      "finalApproval": false
+    },
+    {
+      "id": "A-2024-25",
+      "number": "25",
+      "title": "تعديل القرار 81",
+      "type": "قرار وزاري",
+      "rank": 5,
+      "date": "2024-03-03",
+      "priority": "تشغيلي",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R20_APPRENTICESHIP_CONTINUING.md",
+      "source": null,
+      "verification": "متن كامل؛ لا تعميم على الحضوري",
+      "finalApproval": false
+    },
+    {
+      "id": "A-2012-43",
+      "number": "43",
+      "title": "العلاقة الوظيفية لشبكة الهندسة البيداغوجية",
+      "type": "قرار وزاري",
+      "rank": 5,
+      "date": "2012-05-28",
+      "priority": "تشغيلي",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R21_PEDAGOGICAL_ENGINEERING_RESOURCES.md",
+      "source": null,
+      "verification": "AR كامل؛ FR م22–27 غائبة",
+      "finalApproval": false
+    },
+    {
+      "id": "A-2012-44",
+      "number": "44",
+      "title": "المصفوفات البيداغوجية",
+      "type": "قرار وزاري",
+      "rank": 5,
+      "date": "2012-05-28",
+      "priority": "تشغيلي",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R21_PEDAGOGICAL_ENGINEERING_RESOURCES.md",
+      "source": null,
+      "verification": "المتن متاح؛ الملحق غير مسترجع",
+      "finalApproval": false
+    },
+    {
+      "id": "A-2001-76",
+      "number": "76/2001",
+      "title": "متابعة التربصات التطبيقية والتكوين في الوسط المهني",
+      "type": "قرار وزاري",
+      "rank": 5,
+      "date": "2001",
+      "priority": "تشغيلي",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R26_PRACTICAL_TRAINING.md",
+      "source": null,
+      "verification": "متن AR؛ تحفظات الهوية والسريان",
+      "finalApproval": false
+    },
+    {
+      "id": "A-2017-12-12",
+      "number": "12 ديسمبر 2017",
+      "title": "شروط وكيفيات تسليم شهادات التكوين المهني الأولي",
+      "type": "قرار وزاري",
+      "rank": 5,
+      "date": "2017-12-12",
+      "priority": "تشغيلي",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R27_CERTIFICATION_EXAMINATION_MANAGEMENT.md",
+      "source": null,
+      "verification": "يقرأ مع النصوص اللاحقة؛ لا حسم كل الآجال",
+      "finalApproval": false
+    },
+    {
+      "id": "LAW-1988-007",
+      "number": "88-07",
+      "title": "الوقاية الصحية والأمن وطب العمل",
+      "type": "قانون",
+      "rank": 2,
+      "date": "1988",
+      "priority": "تشغيلي",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/LEGAL_CORPUS_INDEX.md",
+      "source": null,
+      "verification": "مرجع ضمن حزمة الإطلاق؛ الانطباق التفصيلي غير محقق",
+      "finalApproval": false
+    },
+    {
+      "id": "C-2019-05",
+      "number": "05/2019",
+      "title": "اقتناء وتزويد المؤسسات بالتجهيزات",
+      "type": "منشور",
+      "rank": 6,
+      "date": "2019-07-18",
+      "priority": "تشغيلي",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R29_PEDAGOGICAL_MATRICES_AND_EQUIPMENT.md",
+      "source": null,
+      "verification": "AR/FR؛ لا يعد مدونة م27",
+      "finalApproval": false
+    }
+  ],
+  "org": [
+    {
+      "id": "DIR",
+      "title": "مدير المعهد",
+      "fr": "Directeur de l’institut",
+      "parent": null,
+      "ref": "DE-2012-125",
+      "articles": "5، 17–19",
+      "note": "قيادة وتنسيق وتنفيذ برنامج النشاط والتقرير السنوي؛ تلخيص R23."
+    },
+    {
+      "id": "IO",
+      "title": "المديرية الفرعية للإعلام والتوجيه والرقمنة والإدماج المهني",
+      "fr": "Information, orientation, numérisation et insertion professionnelle",
+      "parent": "DIR",
+      "ref": "AIM-2023-01-29",
+      "articles": "2–3",
+      "note": "اختصاصات على مستوى المديرية الفرعية؛ لا توزيع تفصيلي تلقائي على المصالح."
+    },
+    {
+      "id": "ST",
+      "title": "المديرية الفرعية للدراسات والتربصات",
+      "fr": "Études et stages",
+      "parent": "DIR",
+      "ref": "AIM-2023-01-29",
+      "articles": "2، 4",
+      "note": "التخطيط الحضوري والمتابعة التقنية والبيداغوجية والمساهمة في الهندسة والتوثيق."
+    },
+    {
+      "id": "AC",
+      "title": "المديرية الفرعية للتمهين والتكوين المهني المتواصل",
+      "fr": "Apprentissage et formation professionnelle continue",
+      "parent": "DIR",
+      "ref": "AIM-2023-01-29",
+      "articles": "2، 5",
+      "note": "التمهين والمتواصل والشراكة؛ التنصيب بالتنسيق."
+    },
+    {
+      "id": "AF",
+      "title": "المديرية الفرعية للإدارة والمالية",
+      "fr": "Administration et finances",
+      "parent": "DIR",
+      "ref": "AIM-2023-01-29",
+      "articles": "2، 6",
+      "note": "نطاق محدود إلى الموارد والتجهيز والصيانة وظروف التكوين؛ لا تقييم مالي شامل."
+    },
+    {
+      "id": "IO1",
+      "title": "مصلحة الإعلام والتوجيه والرقمنة",
+      "fr": null,
+      "parent": "IO",
+      "ref": "AIM-2023-01-29",
+      "articles": "3",
+      "note": "تسمية وصفية من R23؛ الاختصاص التفصيلي للمصلحة غير مثبت."
+    },
+    {
+      "id": "IO2",
+      "title": "مصلحة المراقبة العامة والمرافقة والمساعدة على الإدماج المهني",
+      "fr": null,
+      "parent": "IO",
+      "ref": "AIM-2023-01-29",
+      "articles": "3",
+      "note": "تسمية وصفية من R23؛ الاختصاص التفصيلي للمصلحة غير مثبت."
+    },
+    {
+      "id": "ST1",
+      "title": "مصلحة تنظيم ومتابعة التكوين الحضوري والتربصات التطبيقية في الوسط المهني",
+      "fr": null,
+      "parent": "ST",
+      "ref": "AIM-2023-01-29",
+      "articles": "4",
+      "note": "تسمية وصفية من R23؛ الاختصاص التفصيلي للمصلحة غير مثبت."
+    },
+    {
+      "id": "ST2",
+      "title": "مصلحة التوثيق والدعائم البيداغوجية",
+      "fr": null,
+      "parent": "ST",
+      "ref": "AIM-2023-01-29",
+      "articles": "4",
+      "note": "تسمية وصفية من R23؛ الاختصاص التفصيلي للمصلحة غير مثبت."
+    },
+    {
+      "id": "AC1",
+      "title": "مصلحة التمهين",
+      "fr": null,
+      "parent": "AC",
+      "ref": "AIM-2023-01-29",
+      "articles": "5",
+      "note": "تسمية وصفية من R23؛ الاختصاص التفصيلي للمصلحة غير مثبت."
+    },
+    {
+      "id": "AC2",
+      "title": "مصلحة التكوين المهني المتواصل والشراكة",
+      "fr": null,
+      "parent": "AC",
+      "ref": "AIM-2023-01-29",
+      "articles": "5",
+      "note": "تسمية وصفية من R23؛ الاختصاص التفصيلي للمصلحة غير مثبت."
+    },
+    {
+      "id": "AF1",
+      "title": "مصلحة المستخدمون والتكوين",
+      "fr": null,
+      "parent": "AF",
+      "ref": "AIM-2023-01-29",
+      "articles": "6",
+      "note": "تسمية وصفية من R23؛ الاختصاص التفصيلي للمصلحة غير مثبت."
+    },
+    {
+      "id": "AF2",
+      "title": "مصلحة الميزانية والمحاسبة",
+      "fr": null,
+      "parent": "AF",
+      "ref": "AIM-2023-01-29",
+      "articles": "6",
+      "note": "تسمية وصفية من R23؛ الاختصاص التفصيلي للمصلحة غير مثبت."
+    },
+    {
+      "id": "AF3",
+      "title": "مصلحة المقتصدية والوسائل العامة والأرشيف",
+      "fr": null,
+      "parent": "AF",
+      "ref": "AIM-2023-01-29",
+      "articles": "6",
+      "note": "تسمية وصفية من R23؛ الاختصاص التفصيلي للمصلحة غير مثبت."
+    }
+  ],
+  "cards": [
+    {
+      "id": "F01",
+      "title": "قيادة المعهد والتنسيق",
+      "structures": [
+        "DIR"
+      ],
+      "ref": "DE-2012-125",
+      "articles": "5، 17–19",
+      "summary": "برنامج النشاط وتنفيذه والتقرير السنوي",
+      "gaps": "014،026",
+      "kind": "خريطة وظيفية بحثية مستندة إلى نص",
+      "applicability": "تحتاج تحقيقًا بحسب المهمة والفوج",
+      "obligation": null,
+      "performanceCriterion": null,
+      "evidence": null,
+      "assessmentEnabled": false,
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R23_INSFP_FUNCTIONAL_REFERENCES.md"
+    },
+    {
+      "id": "F02",
+      "title": "إعداد عروض التكوين",
+      "structures": [
+        "DIR",
+        "IO",
+        "ST",
+        "AC"
+      ],
+      "ref": "DE-2012-125",
+      "articles": "4، 8، 9",
+      "summary": "الشعب المحددة للمعهد؛ شروط المادة 9 في نطاقها الخاص، لا تعميم على كل فوج",
+      "gaps": "002،010،011",
+      "kind": "خريطة وظيفية بحثية مستندة إلى نص",
+      "applicability": "تحتاج تحقيقًا بحسب المهمة والفوج",
+      "obligation": null,
+      "performanceCriterion": null,
+      "evidence": null,
+      "assessmentEnabled": false,
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R23_INSFP_FUNCTIONAL_REFERENCES.md"
+    },
+    {
+      "id": "F03",
+      "title": "الإعلام والتوجيه والإدماج",
+      "structures": [
+        "IO"
+      ],
+      "ref": "AIM-2023-01-29",
+      "articles": "3",
+      "summary": "التوجيه والإدماج؛ التنصيب مشترك وظيفيًا",
+      "gaps": "015،021،027",
+      "kind": "خريطة وظيفية بحثية مستندة إلى نص",
+      "applicability": "تحتاج تحقيقًا بحسب المهمة والفوج",
+      "obligation": null,
+      "performanceCriterion": null,
+      "evidence": null,
+      "assessmentEnabled": false,
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R23_INSFP_FUNCTIONAL_REFERENCES.md"
+    },
+    {
+      "id": "F04",
+      "title": "التخطيط والتكوين الحضوري",
+      "structures": [
+        "ST"
+      ],
+      "ref": "AIM-2023-01-29",
+      "articles": "4",
+      "summary": "تنظيم التكوين الحضوري ومتابعته",
+      "gaps": "008،010،025،029",
+      "kind": "خريطة وظيفية بحثية مستندة إلى نص",
+      "applicability": "تحتاج تحقيقًا بحسب المهمة والفوج",
+      "obligation": null,
+      "performanceCriterion": null,
+      "evidence": null,
+      "assessmentEnabled": false,
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R23_INSFP_FUNCTIONAL_REFERENCES.md"
+    },
+    {
+      "id": "F05",
+      "title": "متابعة المكونين",
+      "structures": [
+        "ST",
+        "AF"
+      ],
+      "ref": "AIM-2023-01-29",
+      "articles": "4، 6",
+      "summary": "متابعة تقنية وبيداغوجية وتحسين التأهيل؛ لا تفويض مفترض",
+      "gaps": "013،025",
+      "kind": "خريطة وظيفية بحثية مستندة إلى نص",
+      "applicability": "تحتاج تحقيقًا بحسب المهمة والفوج",
+      "obligation": null,
+      "performanceCriterion": null,
+      "evidence": null,
+      "assessmentEnabled": false,
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R23_INSFP_FUNCTIONAL_REFERENCES.md"
+    },
+    {
+      "id": "F06",
+      "title": "التربصات التطبيقية والإشهاد",
+      "structures": [
+        "ST"
+      ],
+      "ref": "AIM-2023-01-29",
+      "articles": "4",
+      "summary": "تنظيم ومتابعة التربصات ورقمنة الشهادات؛ تفاصيل الإشهاد قيد التحقيق",
+      "gaps": "003،007،045",
+      "kind": "خريطة وظيفية بحثية مستندة إلى نص",
+      "applicability": "تحتاج تحقيقًا بحسب المهمة والفوج",
+      "obligation": null,
+      "performanceCriterion": null,
+      "evidence": null,
+      "assessmentEnabled": false,
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R23_INSFP_FUNCTIONAL_REFERENCES.md"
+    },
+    {
+      "id": "F07",
+      "title": "التمهين",
+      "structures": [
+        "AC",
+        "IO"
+      ],
+      "ref": "AIM-2023-01-29",
+      "articles": "3، 5",
+      "summary": "تنظيم التمهين والتنسيق؛ 81/25 للمستوى الخامس",
+      "gaps": "020،034–041",
+      "kind": "خريطة وظيفية بحثية مستندة إلى نص",
+      "applicability": "تحتاج تحقيقًا بحسب المهمة والفوج",
+      "obligation": null,
+      "performanceCriterion": null,
+      "evidence": null,
+      "assessmentEnabled": false,
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R23_INSFP_FUNCTIONAL_REFERENCES.md"
+    },
+    {
+      "id": "F08",
+      "title": "التكوين المتواصل والشراكة",
+      "structures": [
+        "AC"
+      ],
+      "ref": "AIM-2023-01-29",
+      "articles": "5",
+      "summary": "تنظيم المتواصل والشراكة؛ تطبيقات 24-74 غير مكتملة",
+      "gaps": "004،005،006",
+      "kind": "خريطة وظيفية بحثية مستندة إلى نص",
+      "applicability": "تحتاج تحقيقًا بحسب المهمة والفوج",
+      "obligation": null,
+      "performanceCriterion": null,
+      "evidence": null,
+      "assessmentEnabled": false,
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R23_INSFP_FUNCTIONAL_REFERENCES.md"
+    },
+    {
+      "id": "F09",
+      "title": "التوثيق والدعائم والهندسة",
+      "structures": [
+        "ST"
+      ],
+      "ref": "AIM-2023-01-29",
+      "articles": "4",
+      "summary": "مساهمة في الهندسة وإعداد الدعائم؛ لا سلطة مصادقة ذاتية",
+      "gaps": "010،012،019",
+      "kind": "خريطة وظيفية بحثية مستندة إلى نص",
+      "applicability": "تحتاج تحقيقًا بحسب المهمة والفوج",
+      "obligation": null,
+      "performanceCriterion": null,
+      "evidence": null,
+      "assessmentEnabled": false,
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R23_INSFP_FUNCTIONAL_REFERENCES.md"
+    },
+    {
+      "id": "F10",
+      "title": "التجهيزات والموارد والصيانة",
+      "structures": [
+        "AF",
+        "ST",
+        "AC"
+      ],
+      "ref": "AIM-2023-01-29",
+      "articles": "4–6",
+      "summary": "تقاطعات الموارد مع التكوين؛ لا تقييم مالي تفصيلي",
+      "gaps": "011،017،030",
+      "kind": "خريطة وظيفية بحثية مستندة إلى نص",
+      "applicability": "تحتاج تحقيقًا بحسب المهمة والفوج",
+      "obligation": null,
+      "performanceCriterion": null,
+      "evidence": null,
+      "assessmentEnabled": false,
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R23_INSFP_FUNCTIONAL_REFERENCES.md"
+    },
+    {
+      "id": "F11",
+      "title": "تقويم الأداء المؤسسي",
+      "structures": [
+        "DIR",
+        "IO",
+        "ST",
+        "AC"
+      ],
+      "ref": "LAW-2008-007",
+      "articles": "22",
+      "summary": "التقييم الدوري للنشاطات؛ كيفيات ومعايير الوزير غير مسترجعة",
+      "gaps": "029",
+      "kind": "خريطة وظيفية بحثية مستندة إلى نص",
+      "applicability": "تحتاج تحقيقًا بحسب المهمة والفوج",
+      "obligation": null,
+      "performanceCriterion": null,
+      "evidence": null,
+      "assessmentEnabled": false,
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R23_INSFP_FUNCTIONAL_REFERENCES.md"
+    },
+    {
+      "id": "F12",
+      "title": "مهام الأساتذة واستغلال الحجم الساعي",
+      "structures": [
+        "ST",
+        "AC"
+      ],
+      "ref": "DE-2009-093",
+      "articles": "6، 28، 32، 33",
+      "summary": "أعمال التدريس والتحضير والتقييم والمتابعة؛ لا تحديد قيمة فردية دون النص التطبيقي",
+      "gaps": "025",
+      "kind": "خريطة وظيفية بحثية مستندة إلى نص",
+      "applicability": "تحتاج تحقيقًا بحسب المهمة والفوج",
+      "obligation": null,
+      "performanceCriterion": null,
+      "evidence": null,
+      "assessmentEnabled": false,
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R24_INSFP_PEDAGOGICAL_PERSONNEL.md"
+    }
+  ],
+  "programs": [
+    {
+      "code": "MME1803",
+      "title": "ميكاترونيك السيارات",
+      "fr": "Mécatronique automobile",
+      "level": "BTS V",
+      "edition": "2022",
+      "visa": "MME 13/18/22",
+      "docs": [
+        "RAP 41 ص",
+        "RC 48 ص",
+        "PE 120 ص",
+        "PEq 48 ص"
+      ],
+      "status": "عينة لبنية البيانات؛ لا قرار مصادقة أو سريان مثبت",
+      "cautions": "اختلاف عدد MC وترقيمها، أحجام ساعية، رمز MME1718 في صفحات أخيرة، تعداد 25 مقابل مجموعتين من 20. لا اعتماد للقيم المتعارضة.",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R29_PEDAGOGICAL_MATRICES_AND_EQUIPMENT.md"
+    },
+    {
+      "code": null,
+      "title": "إدارة مراكز البيانات",
+      "fr": "Administrateur Datacenter",
+      "level": "BTS V",
+      "edition": "2016",
+      "visa": "INF 11/16/16",
+      "docs": [
+        "RC 41 ص",
+        "PEq 49 ص"
+      ],
+      "status": "مرشح ناقص؛ الرمز فارغ في الغلاف",
+      "cautions": "PE/RAP اسمان في المجلد فقط؛ لا اعتماد أو تحيين مثبت.",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R29_PEDAGOGICAL_MATRICES_AND_EQUIPMENT.md"
+    },
+    {
+      "code": "TAG1203",
+      "title": "الشراء والتموين",
+      "fr": "Achat et approvisionnement",
+      "level": "BT IV",
+      "edition": "2015",
+      "visa": "TAG 29/12/15",
+      "docs": [
+        "RC 28 ص",
+        "PEq 16 ص"
+      ],
+      "status": "خارج عينة BTS؛ سجل تاريخي",
+      "cautions": "الغلاف BT خلاف اسم ملف RC؛ لا تعميم.",
+      "report": "https://github.com/scientifica007/IRM-VET/blob/abee6db5c86eadcf3d659630747693f72da06cc0/research/R29_PEDAGOGICAL_MATRICES_AND_EQUIPMENT.md"
+    }
+  ],
+  "rnfc": {
+    "url": "https://rnfc.dz/fr/",
+    "guide": "https://rnfc.dz/guide-rnfc/co/grain6.html",
+    "archivist": "https://github.com/scientifica007/RNFC_Digital_Archivist",
+    "hierarchy": [
+      "قطاع",
+      "مجال",
+      "مجال فرعي",
+      "تخصص",
+      "مجموعة كفاءات",
+      "كفاءة"
+    ],
+    "status": "الصفحة الفرنسية ودليل الاستخدام متاحان عبر الفهرسة؛ لا استيراد مباشر أو مطابقة أكواد أو اعتماد قانوني في الإصدار الأول.",
+    "archivistEvidence": "README: 795 تخصصًا / 1263 مجموعة / 9070 معرف كفاءة في لقطة التجربة؛ لا مساواة مع عدادات الموقع أو ادعاء اكتمال."
+  }
+}

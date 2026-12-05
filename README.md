@@ -7,7 +7,9 @@ Institutional Reference Model for Vocational Education and Training
 
 المحوران: الامتثال القانوني والتنظيمي؛ الفعالية والمردودية وتحقيق مخرجات التكوين. لا يُختزل أحدهما في الآخر.
 
-**الحالة: Phase 01 — Reference Corpus Discovery and Acquisition (الاستقصاء وجمع المتون المرجعية).** لا تصميم للمنصة ولا برمجة ولا اعتماد لمعايير تقييم قبل نضج المرجعيات.
+**الحالة الحالية: Phase 02 — Incremental Development & Reference Integration.** تطوير Web v0.1.0 وفق MVP مع استمرار التحقيق؛ لا اعتماد قانوني نهائي أو تقييم آلي. الإصدار الوثائقي R29 v0.25 محفوظ.
+
+- [الانتقال إلى المرحلة الثانية](development/PHASE_02.md) · [مصادر التطبيق](docs/) · [تشغيل محلي](docs/README.md)
 
 - [الميثاق](CHARTER.md) · [الوضعية](PROJECT_STATE.md) · [ذاكرة المشروع](PROJECT_MEMORY.md) · [القرارات](DECISIONS.md) · [التغييرات](CHANGELOG.md)
 - [الفهرس القانوني](research/LEGAL_CORPUS_INDEX.md) · [الفهرس البيداغوجي](research/PEDAGOGICAL_CORPUS_INDEX.md)
