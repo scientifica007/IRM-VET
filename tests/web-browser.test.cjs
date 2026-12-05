@@ -31,6 +31,15 @@ test('desktop and mobile: navigation, RTL, search, filters and reference guardra
   await page.locator('#rank').selectOption({label:'قانون'});assert.equal(await page.locator('#results .card').count(),3);
   await page.locator('nav a[href="#programs"]').click();
   await page.getByRole('heading',{name:'ميكاترونيك السيارات'}).waitFor();
+  assert.equal(await page.locator('#specialty-results .specialty').count(),6);
+  await page.locator('#specialty-branch').selectOption('TAG');assert.equal(await page.locator('#specialty-results .specialty').count(),2);
+  await page.locator('#specialty-branch').selectOption('');
+  await page.locator('#specialty-sector').selectOption('C');assert.equal(await page.locator('#specialty-results .specialty').count(),2);
+  await page.locator('#specialty-sector').selectOption('');
+  await page.locator('#specialty-query').fill('IAA0713');assert.equal(await page.locator('#specialty-results .specialty').count(),1);
+  await page.locator('#specialty-results summary').click();assert.ok(await page.getByText('3060 ساعة إجمالية',{exact:true}).isVisible());
+  await page.locator('#specialty-query').fill('');assert.equal(await page.locator('#specialty-results .specialty').count(),6);
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
   assert.ok((await page.locator('#view').textContent()).includes('BT IV'));
   assert.ok((await page.locator('#view').textContent()).includes('لا قرار مصادقة'));
   await page.locator('nav a[href="#quality"]').click();

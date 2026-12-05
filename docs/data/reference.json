@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "documentVersion": "0.25",
   "date": "2026-12-05",
   "scope": "INSFP — أولوية BTS",
@@ -714,7 +714,271 @@
       "مجموعة كفاءات",
       "كفاءة"
     ],
-    "status": "الصفحة الفرنسية ودليل الاستخدام متاحان عبر الفهرسة؛ لا استيراد مباشر أو مطابقة أكواد أو اعتماد قانوني في الإصدار الأول.",
+    "status": "المقابلة الستية الحالية من فهرس ثانوي، إلى حين مطابقة البطاقات الأصلية.",
     "archivistEvidence": "README: 795 تخصصًا / 1263 مجموعة / 9070 معرف كفاءة في لقطة التجربة؛ لا مساواة مع عدادات الموقع أو ادعاء اكتمال."
-  }
+  },
+  "selectedSpecialties": [
+    {
+      "id": "SP-001",
+      "code": "IAA0713",
+      "branch": "IAA",
+      "title": "مراقبة النوعية في الصناعات الغذائية",
+      "fr": "Contrôle de qualité dans les industries agroalimentaires",
+      "nomenclature2019": {
+        "branchTitle": "صناعة الأغذية الزراعية",
+        "title": "مراقبة النوعية في الصناعات الغذائية",
+        "qualificationLevel": 5,
+        "diploma": "BTS",
+        "durationMonths": 30,
+        "admission": "الثالثة ثانوي",
+        "pdfPage": 54,
+        "source": "https://mvet.gov.dz/wp-content/uploads/2024/10/Nomenclature-2019-en-LA.pdf#page=54",
+        "verification": "مطابقة نصية؛ تعذر العرض البصري."
+      },
+      "rnfc": {
+        "codeReported": "IAA0713",
+        "titleReported": "مراقبة النوعية في الصناعات الغدائية",
+        "sectorCodeReported": "C",
+        "sectorReported": "الصناعة",
+        "domain": null,
+        "subdomain": null,
+        "officialCardVerified": false,
+        "source": "https://kafaa.work/ar/specialites",
+        "status": "قرينة من فهرس ثانوي؛ البطاقة الرسمية غير متحققة."
+      },
+      "archiveDiscovery": {
+        "status": "مجلدات مرشحة بالرمز؛ لم تتحقق محتوياتها أو المصادقة أو السريان.",
+        "fileIdentityVerified": false
+      },
+      "programs": [
+        {
+          "edition": 2023,
+          "visa": "IAA09/07/23",
+          "mode": "حضوري — وفق R08",
+          "approvalDecision": null,
+          "currentApplicability": null,
+          "status": "حزمة مهيكلة؛ R08 سجل مطابقة بصمات أربعة أصول؛ لا اعتماد نهائي.",
+          "docs": [
+            {
+              "type": "FICHEPAR",
+              "title": "البطاقة الوصفية",
+              "source": "https://github.com/scientifica007/Training_Programs/blob/a150799a4a41330ca2e51bf4c838784ae2fef563/programs/IAA0713/IAA0713-FICHEPAR.md"
+            },
+            {
+              "type": "RAP",
+              "title": "مرجع النشاطات المهنية",
+              "source": "https://github.com/scientifica007/Training_Programs/blob/a150799a4a41330ca2e51bf4c838784ae2fef563/programs/IAA0713/IAA0713-RAP.md"
+            },
+            {
+              "type": "RC",
+              "title": "المرجع الإشهادي",
+              "source": "https://github.com/scientifica007/Training_Programs/blob/a150799a4a41330ca2e51bf4c838784ae2fef563/programs/IAA0713/IAA0713-RC.md"
+            },
+            {
+              "type": "PE",
+              "title": "برنامج الدراسة",
+              "source": "https://github.com/scientifica007/Training_Programs/blob/a150799a4a41330ca2e51bf4c838784ae2fef563/programs/IAA0713/IAA0713-PE.md"
+            }
+          ],
+          "missing": [
+            "PEq",
+            "GE",
+            "GP",
+            "GO",
+            "قرار المصادقة المستقل"
+          ],
+          "normalized": {
+            "totalHours": 3060,
+            "taughtHours": 2448,
+            "stageHours": 612,
+            "moduleCount": 23,
+            "qualifyingCount": 13,
+            "complementaryCount": 10,
+            "source": "https://github.com/scientifica007/Training_Programs/blob/a150799a4a41330ca2e51bf4c838784ae2fef563/programs/IAA0713/IAA0713-program.normalized.json"
+          },
+          "quality": {
+            "count": 7,
+            "source": "https://github.com/scientifica007/Training_Programs/blob/a150799a4a41330ca2e51bf4c838784ae2fef563/programs/IAA0713/DISCREPANCIES.md",
+            "summary": "رموز وساعات الوحدات، تسمية MQ6، ترميز الكفاءات وجدول التقاطع، ترتيب المهام وشروط الالتحاق."
+          }
+        }
+      ],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "SP-002",
+      "code": "INT0703",
+      "branch": "INT",
+      "title": "إعلام آلي / خيار: قاعدة المعطيات",
+      "fr": "Informatique / option : Base de données",
+      "nomenclature2019": {
+        "branchTitle": "إعلام آلي – الرقمنة – الإتصالات",
+        "title": "إعلام آلي / خيار: قاعدة المعطيات",
+        "qualificationLevel": 5,
+        "diploma": "BTS",
+        "durationMonths": 30,
+        "admission": "الثالثة ثانوي",
+        "pdfPage": 58,
+        "source": "https://mvet.gov.dz/wp-content/uploads/2024/10/Nomenclature-2019-en-LA.pdf#page=58",
+        "verification": "مطابقة نصية؛ تعذر العرض البصري."
+      },
+      "rnfc": {
+        "codeReported": "INT0703",
+        "titleReported": "إعلام آلي / خيار: قاعدة المعطيات",
+        "sectorCodeReported": "L",
+        "sectorReported": "دعم المؤسسة",
+        "domain": null,
+        "subdomain": null,
+        "officialCardVerified": false,
+        "source": "https://kafaa.work/ar/specialites",
+        "status": "قرينة من فهرس ثانوي؛ البطاقة الرسمية غير متحققة."
+      },
+      "archiveDiscovery": {
+        "status": "مجلدات مرشحة بالرمز؛ لم تتحقق محتوياتها أو المصادقة أو السريان.",
+        "fileIdentityVerified": false
+      },
+      "programs": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "SP-003",
+      "code": "BTP0720",
+      "branch": "BTP",
+      "title": "مسير أشغال البناء",
+      "fr": "Conducteur de travaux bâtiment",
+      "nomenclature2019": {
+        "branchTitle": "البناء والأشغال العمومية",
+        "title": "مسير أشغال البناء",
+        "qualificationLevel": 5,
+        "diploma": "BTS",
+        "durationMonths": 30,
+        "admission": "الثالثة ثانوي",
+        "pdfPage": 31,
+        "source": "https://mvet.gov.dz/wp-content/uploads/2024/10/Nomenclature-2019-en-LA.pdf#page=31",
+        "verification": "مطابقة نصية؛ تعذر العرض البصري."
+      },
+      "rnfc": {
+        "codeReported": "BTP0720",
+        "titleReported": "مُسيّر أشغال البناء",
+        "sectorCodeReported": "F",
+        "sectorReported": "البناء، الأشغال العمومية والري",
+        "domain": null,
+        "subdomain": null,
+        "officialCardVerified": false,
+        "source": "https://kafaa.work/ar/specialites",
+        "status": "قرينة من فهرس ثانوي؛ البطاقة الرسمية غير متحققة."
+      },
+      "archiveDiscovery": {
+        "status": "مجلدات مرشحة بالرمز؛ لم تتحقق محتوياتها أو المصادقة أو السريان.",
+        "fileIdentityVerified": false
+      },
+      "programs": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "SP-004",
+      "code": "TAG0717",
+      "branch": "TAG",
+      "title": "تسيير الموارد البشرية",
+      "fr": "Gestion des ressources humaines",
+      "nomenclature2019": {
+        "branchTitle": "تقنيات الإدارة و التسيير",
+        "title": "تسيير الموارد البشرية",
+        "qualificationLevel": 5,
+        "diploma": "BTS",
+        "durationMonths": 30,
+        "admission": "الثالثة ثانوي",
+        "pdfPage": 75,
+        "source": "https://mvet.gov.dz/wp-content/uploads/2024/10/Nomenclature-2019-en-LA.pdf#page=75",
+        "verification": "مطابقة نصية؛ تعذر العرض البصري."
+      },
+      "rnfc": {
+        "codeReported": "TAG0717",
+        "titleReported": "تسيير الموارد البشرية",
+        "sectorCodeReported": "L",
+        "sectorReported": "دعم المؤسسة",
+        "domain": null,
+        "subdomain": null,
+        "officialCardVerified": false,
+        "source": "https://kafaa.work/ar/specialites",
+        "status": "قرينة من فهرس ثانوي؛ البطاقة الرسمية غير متحققة."
+      },
+      "archiveDiscovery": {
+        "status": "مجلدات مرشحة بالرمز؛ لم تتحقق محتوياتها أو المصادقة أو السريان.",
+        "fileIdentityVerified": false
+      },
+      "programs": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "SP-005",
+      "code": "TAG0714",
+      "branch": "TAG",
+      "title": "المحاسبة و التسيير",
+      "fr": "Comptabilité et gestion",
+      "nomenclature2019": {
+        "branchTitle": "تقنيات الإدارة و التسيير",
+        "title": "المحاسبة و التسيير",
+        "qualificationLevel": 5,
+        "diploma": "BTS",
+        "durationMonths": 30,
+        "admission": "الثالثة ثانوي",
+        "pdfPage": 75,
+        "source": "https://mvet.gov.dz/wp-content/uploads/2024/10/Nomenclature-2019-en-LA.pdf#page=75",
+        "verification": "مطابقة نصية؛ تعذر العرض البصري."
+      },
+      "rnfc": {
+        "codeReported": "TAG0714",
+        "titleReported": "المحاسبة والتسيير",
+        "sectorCodeReported": "L",
+        "sectorReported": "دعم المؤسسة",
+        "domain": null,
+        "subdomain": null,
+        "officialCardVerified": false,
+        "source": "https://kafaa.work/ar/specialites",
+        "status": "قرينة من فهرس ثانوي؛ البطاقة الرسمية غير متحققة."
+      },
+      "archiveDiscovery": {
+        "status": "مجلدات مرشحة بالرمز؛ لم تتحقق محتوياتها أو المصادقة أو السريان.",
+        "fileIdentityVerified": false
+      },
+      "programs": [],
+      "assessmentEnabled": false
+    },
+    {
+      "id": "SP-006",
+      "code": "ELE0714",
+      "branch": "ELE",
+      "title": "الكهرباء الصناعية",
+      "fr": "Électricité industrielle",
+      "nomenclature2019": {
+        "branchTitle": "الكهرباء – الإلكترونيك- طاقوية",
+        "title": "الكهرباء الصناعية",
+        "qualificationLevel": 5,
+        "diploma": "BTS",
+        "durationMonths": 30,
+        "admission": "الثالثة ثانوي",
+        "pdfPage": 46,
+        "source": "https://mvet.gov.dz/wp-content/uploads/2024/10/Nomenclature-2019-en-LA.pdf#page=46",
+        "verification": "مطابقة نصية؛ تعذر العرض البصري."
+      },
+      "rnfc": {
+        "codeReported": "ELE0714",
+        "titleReported": "الكهرباء الصناعية",
+        "sectorCodeReported": "C",
+        "sectorReported": "الصناعة",
+        "domain": null,
+        "subdomain": null,
+        "officialCardVerified": false,
+        "source": "https://kafaa.work/ar/specialites",
+        "status": "قرينة من فهرس ثانوي؛ البطاقة الرسمية غير متحققة."
+      },
+      "archiveDiscovery": {
+        "status": "مجلدات مرشحة بالرمز؛ لم تتحقق محتوياتها أو المصادقة أو السريان.",
+        "fileIdentityVerified": false
+      },
+      "programs": [],
+      "assessmentEnabled": false
+    }
+  ]
 }
