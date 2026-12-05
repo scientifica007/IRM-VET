@@ -49,12 +49,13 @@ test('desktop and mobile: navigation, RTL, search, filters and reference guardra
   await page.getByText('الأهداف المرحلية والمعايير الخاصة والمحتوى (1 صفحات)',{exact:true}).click();
   assert.ok(await page.locator('#goal-results table').isVisible());
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
-  await page.locator('.explorer-tabs a[href$="/competencies"]').click();await page.getByRole('heading',{name:'المرجع الإشهادي'}).waitFor();
-  await page.locator('.explorer-tabs a[href$="/activities"]').click();await page.getByRole('heading',{name:'النشاطات المهنية'}).waitFor();
-  await page.locator('.explorer-tabs a[href$="/curriculum"]').click();await page.getByRole('heading',{name:'برنامج الدراسة'}).waitFor();
-  await page.locator('.explorer-tabs a[href$="/stage"]').click();await page.getByRole('heading',{name:'التربص التطبيقي'}).waitFor();
-  await page.locator('.explorer-tabs a[href$="/resources"]').click();await page.getByRole('heading',{name:'التجهيز ومتطلبات التأطير'}).waitFor();
-  await page.locator('.explorer-tabs a[href$="/quality"]').click();await page.getByRole('heading',{name:'المصادر والتحفظات'}).waitFor();
+  for(const [tab,label] of [['competencies','المرجع الإشهادي'],['activities','النشاطات المهنية'],['curriculum','برنامج الدراسة'],['stage','التربص التطبيقي'],['resources','التجهيز ومتطلبات التأطير'],['quality','المصادر والتحفظات']]){
+   try{
+    await page.locator('.explorer-tabs a[href$="/'+tab+'"]').click();
+    await page.waitForURL('**/#program/IAA0713/'+tab,{timeout:8000});
+    await page.getByRole('heading',{name:label,exact:true}).waitFor({timeout:8000});
+   }catch(err){throw new Error('Tab '+tab+' at '+viewport.width+'px; URL '+page.url()+'; content '+(await page.locator('#explorer-content').textContent().catch(()=>'' )).slice(0,500)+'; errors '+errors.join('; ')+'; '+err.message)}
+  }
   await page.getByRole('link',{name:'العودة إلى التخصصات'}).click();
   await page.locator('#specialty-results .specialty').first().waitFor();assert.equal(await page.locator('#specialty-results .specialty').count(),6);
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
