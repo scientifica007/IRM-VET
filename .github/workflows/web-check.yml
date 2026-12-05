@@ -10,7 +10,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --check docs/app.js && node --check docs/explorer.js && node --check docs/achievement.js && node --check docs/alignment.js && node --check docs/responsibility.js
+      - run: node --check docs/app.js && node --check docs/explorer.js && node --check docs/achievement.js && node --check docs/alignment.js && node --check docs/responsibility.js && node --check docs/gap.js
       - run: node --test tests/web-data.test.cjs
       - run: |
           python3 -m http.server 8000 --directory docs > /tmp/irm-web.log 2>&1 &
