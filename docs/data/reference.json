@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "documentVersion": "0.25",
   "date": "2026-12-05",
   "scope": "INSFP — أولوية BTS",
@@ -800,7 +800,8 @@
             "count": 7,
             "source": "https://github.com/scientifica007/Training_Programs/blob/a150799a4a41330ca2e51bf4c838784ae2fef563/programs/IAA0713/DISCREPANCIES.md",
             "summary": "رموز وساعات الوحدات، تسمية MQ6، ترميز الكفاءات وجدول التقاطع، ترتيب المهام وشروط الالتحاق."
-          }
+          },
+          "explorerPath": "data/programs/IAA0713-2023.json"
         }
       ],
       "assessmentEnabled": false
