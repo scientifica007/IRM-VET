@@ -7,7 +7,7 @@ Institutional Reference Model for Vocational Education and Training
 
 المحوران: الامتثال القانوني والتنظيمي؛ الفعالية والمردودية وتحقيق مخرجات التكوين. لا يُختزل أحدهما في الآخر.
 
-**الحالة الحالية: Phase 02 — Incremental Development & Reference Integration.** تطوير Web v0.1.1 وفق MVP مع استمرار التحقيق؛ لا اعتماد قانوني نهائي أو تقييم آلي. الإصدار الوثائقي R29 v0.25 محفوظ.
+**الحالة الحالية: Phase 02 — Incremental Development & Reference Integration.** تطوير Web v0.1.2 وفق MVP مع استمرار التحقيق؛ لا اعتماد قانوني نهائي أو تقييم آلي. الإصدار الوثائقي R29 v0.25 محفوظ.
 
 - [الانتقال إلى المرحلة الثانية](development/PHASE_02.md) · [مصادر التطبيق](docs/) · [تشغيل محلي](docs/README.md)
 
