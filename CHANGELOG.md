@@ -144,3 +144,6 @@
 - 148/45/0 دون تغيير؛ لا نشر أصول خاصة أو تقييم واقعي. إضافة اختبارات؛ حالة التشغيل الخارجي والنشر قيد التحقق.
 
 - Initial Web checks run 47540295545 PASS (syntax, data, HTTP). Add automated Chromium desktop/mobile smoke test; its result remains separate.
+
+
+2026-12-05 — Web v0.1.0 technical verification: commit 8cb3571e5a05f680054b6a31d4336dc474d1fe28, GitHub Actions run 47540561825 completed SUCCESS, JS syntax, 4 data tests, HTTP serving/JSON byte equality, Chromium desktop 1440×900 and mobile 390×844 navigation/RTL/search/filter/print/error smoke checks. Prior browser dependency failure 47540438863 resolved by Ubuntu 24.04 runner pin. Pages API repository metadata has_pages=false; publication requires Settings → Pages → Deploy from a branch → main /docs. Direct URL not confirmed. Drive folder metadata/list HTTP 400 was followed by successful metadata search confirming root, organized child and classification subfolder; no fresh file-level verification or modifications. RNFC indexed guide and French page retrieved; direct opening unavailable. Next: enable Pages and verify deployed build, then v0.2.0. This documentation-only update preserves tested source and data.
