@@ -142,3 +142,5 @@
 ## 2026-12-05 — Web v0.1.0 (Phase 02)
 - فصل الإصدار البرمجي عن الوثائقي v0.25. إضافة تطبيق RTL ثابت، JSON، 22 مرجعًا، الهيكل و12 خريطة وظيفة وعينات R29 وRNFC.
 - 148/45/0 دون تغيير؛ لا نشر أصول خاصة أو تقييم واقعي. إضافة اختبارات؛ حالة التشغيل الخارجي والنشر قيد التحقق.
+
+- Initial Web checks run 47540295545 PASS (syntax, data, HTTP). Add automated Chromium desktop/mobile smoke test; its result remains separate.

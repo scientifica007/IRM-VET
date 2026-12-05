@@ -79,3 +79,6 @@ R27: 146 سجل،45 GAP،D6=0؛ 5 PDF/106ص،5/5 SHA مطابق؛ 314 متن12/1
 R28: 148 سجل/45 GAP/D6=0؛ استرجاع قرار إنشاء النشرة الرسمية 2 أكتوبر1995 AR/FR (2ص بصريا، SHA مطابق)، مرسوم95-132 هوية من الفهرس، مدونة2019 ص10–11 نصيا؛ XLS أكتوبر2024 خام مسترجع لكن القراءة تعذرت. GAP-025 لم يحسم. [R28](research/R28_TRAINER_WORKLOAD.md).
 
 R29: 148 سجل،45 GAP،D6=0؛ 9 PDF/397ص،9/9 SHA؛ MME1803 أربع وثائق257ص بتأشيرة مشتركة2022 (لا قرار مصادقة مسترجع)، اختلافات PE ومخطط التجهيز؛ Datacenter/2016 تأشيرة مشتركة PEq/RC، TAG1203 BT لا BTS؛ FR منشور5 كامل6ص؛ ملحق44 وم22/27 وGAP-025 مفتوحة. [R29](research/R29_PEDAGOGICAL_MATRICES_AND_EQUIPMENT.md).
+
+
+2026-12-05 — Web v0.1.0 initial technical checks: GitHub Actions 47540295545 SUCCESS; browser test added separately and deployment not yet verified.

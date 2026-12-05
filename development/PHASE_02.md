@@ -9,3 +9,6 @@ RNFC root direct opening failed; indexed French home, official guide and About p
 
 ## Verification and release
 Data invariants and JS syntax checks supplied in tests/web-data.test.cjs and web-check workflow; do not claim CI or browser tests before actual results. Pages branch main /docs needs configuration if not already enabled. Next: actual browser checks desktop/mobile, publish, then Web v0.2.0 responsibilities/councils and evidence-backed cards. Assessment engine deliberately disabled pending criteria/applicability. Preserve both axes independently.
+
+## Technical verification update
+Initial commit 2113202e7465cb885c2307afe3bf577c44a44884: GitHub Actions run 47540295545 completed SUCCESS (JS syntax, four data/HTML checks, HTTP JSON byte comparison). Tree comparison to R29: 32 existing files identical, seven project documents updated, zero removed. Subsequent browser checks added; no success claim before run completes. Pages not yet verified.
