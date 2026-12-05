@@ -1,6 +1,6 @@
 "use strict";
 const explorerCache=new Map();
-const explorerTabs=[["objectives","أهداف التكوين"],["achievement","تحقق الأهداف"],["alignment","المواءمة البيداغوجية"],["responsibility","المسؤوليات"],["gaps","تحليل الفجوات"],["competencies","الكفاءات"],["activities","النشاطات المهنية"],["curriculum","برنامج الدراسة"],["stage","التربص"],["resources","التجهيز والتأطير"],["quality","المصادر والتحفظات"]];
+const explorerTabs=[["objectives","أهداف التكوين"],["ideal","الوضعية المنشودة"],["achievement","تحقق الأهداف"],["alignment","المواءمة البيداغوجية"],["responsibility","المسؤوليات"],["gaps","تحليل الفجوات"],["competencies","الكفاءات"],["activities","النشاطات المهنية"],["curriculum","برنامج الدراسة"],["stage","التربص"],["resources","التجهيز والتأطير"],["quality","المصادر والتحفظات"]];
 function explorerShell(id){const s=model.selectedSpecialties.find(s=>s.code===id);return '<p><a href="#programs">العودة إلى التخصصات</a></p>'+heading(s?s.title:"البرنامج غير متاح","مستكشف البرنامج البيداغوجي · الأهداف والكفاءات ومصادرها")+'<section id="explorer-content" aria-live="polite"><p>تحميل بيانات البرنامج…</p></section>'}
 const frenchText=t=>t?'<div class="source-text" lang="fr" dir="ltr">'+esc(t)+'</div>':'<p class="muted">غير مستخرج بصورة موثوقة.</p>';
 const dataTable=rows=>rows?.length?'<div class="table-scroll"><table dir="ltr" lang="fr"><thead><tr>'+rows[0].map(c=>'<th scope="col">'+esc(c)+'</th>').join("")+'</tr></thead><tbody>'+rows.slice(1).map(r=>'<tr>'+r.map(c=>'<td>'+esc(c)+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>':'<p>لا جدول مستخرج.</p>';
@@ -27,11 +27,12 @@ async function loadExplorer(id,requested){
  host.innerHTML='<p class="muted"><bdi>'+esc(e.code)+' · '+esc(e.edition)+' · '+esc(e.visa)+'</bdi> · نموذج استكشافي</p><nav class="explorer-tabs" aria-label="مستكشف البرنامج">'+explorerTabs.map(([k,t])=>'<a href="#program/'+esc(id)+'/'+k+'" data-tab="'+esc(k)+'">'+esc(t)+'</a>').join("")+'</nav><div id="explorer-tab-content"></div>';
  }
  host.querySelectorAll(".explorer-tabs a").forEach(a=>a.dataset.tab===tab?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
- $("explorer-tab-content").innerHTML=({objectives:objectivesView,achievement:achievementView,alignment:alignmentView,responsibility:programResponsibilityView,gaps:programGapView,competencies:competenciesView,activities:activitiesView,curriculum:curriculumView,stage:stageView,resources:resourcesView,quality:explorerQuality})[tab](e);
+ $("explorer-tab-content").innerHTML=({objectives:objectivesView,ideal:programIdealView,achievement:achievementView,alignment:alignmentView,responsibility:programResponsibilityView,gaps:programGapView,competencies:competenciesView,activities:activitiesView,curriculum:curriculumView,stage:stageView,resources:resourcesView,quality:explorerQuality})[tab](e);
  if(tab==="objectives"){drawGoals(e);$("goal-query").addEventListener("input",()=>drawGoals(e));$("goal-category").addEventListener("change",()=>drawGoals(e))}
  if(tab==="achievement")bindAchievement(e);
  if(tab==="alignment")bindAlignment(e);
  if(tab==="responsibility")bindResponsibility(e);
  if(tab==="gaps")bindGap(e);
+ if(tab==="ideal")bindIdeal(e);
  }catch(err){console.error("Program explorer:",err);if($("explorer-content")===host)host.textContent="تعذر تحميل بيانات البرنامج؛ أعد المحاولة."}
 }
