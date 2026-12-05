@@ -56,6 +56,18 @@ test('desktop and mobile: navigation, RTL, search, filters and reference guardra
     await page.getByRole('heading',{name:label,exact:true}).waitFor({timeout:8000});
    }catch(err){throw new Error('Tab '+tab+' at '+viewport.width+'px; URL '+page.url()+'; content '+(await page.locator('#explorer-content').textContent().catch(()=>'' )).slice(0,500)+'; errors '+errors.join('; ')+'; '+err.message)}
   }
+  await page.locator('.explorer-tabs a[href$="/achievement"]').click();
+  await page.locator('#achievement-module').waitFor();
+  assert.equal(await page.locator('#achievement-module option').count(),23);
+  assert.equal(await page.locator('#ach-result').getAttribute('data-status'),'evidence-gap');
+  await page.locator('#ach-demo').click();assert.equal(await page.locator('#ach-result').getAttribute('data-status'),'supported');
+  await page.locator('#ach-conditions').selectOption('missing');assert.equal(await page.locator('#ach-result').getAttribute('data-status'),'evidence-gap');
+  await page.locator('#achievement-module').selectOption('MC3');
+  await page.locator('#ach-demo').click();assert.equal(await page.locator('#ach-result').getAttribute('data-status'),'reference-gap');
+  await page.locator('#achievement-module').selectOption('MQ1');await page.locator('#ach-demo').click();
+  await page.locator('.ach-criterion').first().selectOption('contrary');assert.equal(await page.locator('#ach-result').getAttribute('data-status'),'contrary');
+  await page.locator('#ach-reset').click();assert.equal(await page.locator('#ach-result').getAttribute('data-status'),'evidence-gap');
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
   await page.getByRole('link',{name:'العودة إلى التخصصات'}).click();
   await page.locator('#specialty-results .specialty').first().waitFor();assert.equal(await page.locator('#specialty-results .specialty').count(),6);
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);

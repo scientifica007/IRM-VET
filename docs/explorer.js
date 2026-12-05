@@ -1,6 +1,6 @@
 "use strict";
 const explorerCache=new Map();
-const explorerTabs=[["objectives","أهداف التكوين"],["competencies","الكفاءات"],["activities","النشاطات المهنية"],["curriculum","برنامج الدراسة"],["stage","التربص"],["resources","التجهيز والتأطير"],["quality","المصادر والتحفظات"]];
+const explorerTabs=[["objectives","أهداف التكوين"],["achievement","تحقق الأهداف"],["competencies","الكفاءات"],["activities","النشاطات المهنية"],["curriculum","برنامج الدراسة"],["stage","التربص"],["resources","التجهيز والتأطير"],["quality","المصادر والتحفظات"]];
 function explorerShell(id){const s=model.selectedSpecialties.find(s=>s.code===id);return '<p><a href="#programs">العودة إلى التخصصات</a></p>'+heading(s?s.title:"البرنامج غير متاح","مستكشف البرنامج البيداغوجي · الأهداف والكفاءات ومصادرها")+'<section id="explorer-content" aria-live="polite"><p>تحميل بيانات البرنامج…</p></section>'}
 const frenchText=t=>t?'<div class="source-text" lang="fr" dir="ltr">'+esc(t)+'</div>':'<p class="muted">غير مستخرج بصورة موثوقة.</p>';
 const dataTable=rows=>rows?.length?'<div class="table-scroll"><table dir="ltr" lang="fr"><thead><tr>'+rows[0].map(c=>'<th scope="col">'+esc(c)+'</th>').join("")+'</tr></thead><tbody>'+rows.slice(1).map(r=>'<tr>'+r.map(c=>'<td>'+esc(c)+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>':'<p>لا جدول مستخرج.</p>';
@@ -14,7 +14,21 @@ function curriculumView(e){return heading("برنامج الدراسة","الت�
 function stageView(e){return heading("التربص التطبيقي","لا استنتاج أهداف التربص أو معايير تقييمه من الحجم الساعي وحده.")+card("التوزيع الموثق",'<span class="stat">'+e.stage.hoursNormalized+' ساعة</span><p>السداسي '+e.stage.semester+'</p><p>'+esc(e.stage.status)+'</p>'+docLink(e.stage.source,57))+notice("أهداف التربص التفصيلية ودليل تقييمه: غير متحقق منهما في الحزمة الحالية.")}
 function resourcesView(e){return heading("التجهيز ومتطلبات التأطير","قرائن موارد من RAP وشروط إنجاز الكفاءات؛ لا مخطط تجهيز معتمد.")+notice(e.equipment.status)+dataTable(e.equipment.rows)+docLink(e.equipment.source,15)+notice("مخطط التجهيز PEq ومتطلبات التأطير الفردية غير متحققة. لا تُشتق كميات أو حصص إلزامية من هذه القائمة.")}
 function explorerQuality(e){return heading("المصادر والتحفظات","لا اعتماد قانوني أو انطباق على فوج مثبت.")+notice(e.sourcePolicy)+card("المصفوفات والعلاقات",'<p>'+esc(e.links.taskCompetency)+'</p>'+link(e.links.crosswalkSource,"جدول التقاطع RC ص21"))+card("النواقص المفتوحة",'<ul>'+e.gaps.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul>')+card("سجل التناقضات",link("https://github.com/scientifica007/Training_Programs/blob/"+e.sourceRevision+"/programs/IAA0713/DISCREPANCIES.md","الحالات السبع في مستودع البرامج"))}
-async function loadExplorer(id,requested){const s=model.selectedSpecialties.find(s=>s.code===id),p=s?.programs.find(p=>p.explorerPath),host=$("explorer-content");if(!p){host.textContent="لا توجد حزمة مستكشف موثقة لهذا التخصص.";return}const tab=explorerTabs.some(x=>x[0]===requested)?requested:"objectives";try{let e=explorerCache.get(p.explorerPath);if(!e){const r=await fetch(p.explorerPath);if(!r.ok)throw Error("HTTP "+r.status);e=await r.json();if(e.code!==id)throw Error("identity");explorerCache.set(p.explorerPath,e)}if($("explorer-content")!==host)return;host.innerHTML='<p class="muted"><bdi>'+esc(e.code)+' · '+esc(e.edition)+' · '+esc(e.visa)+'</bdi> · نموذج استكشافي</p><nav class="explorer-tabs" aria-label="مستكشف البرنامج">'+explorerTabs.map(([k,t])=>'<a href="#program/'+esc(id)+'/'+k+'"'+(k===tab?' aria-current="page"':'')+'>'+esc(t)+'</a>').join("")+'</nav>'+({objectives:objectivesView,competencies:competenciesView,activities:activitiesView,curriculum:curriculumView,stage:stageView,resources:resourcesView,quality:explorerQuality})[tab](e);if(tab==="objectives"){drawGoals(e);$("goal-query").addEventListener("input",()=>drawGoals(e));$("goal-category").addEventListener("change",()=>drawGoals(e))}}catch(err){console.error("Program explorer:",err);if($("explorer-content")===host)host.textContent="تعذر تحميل بيانات البرنامج؛ أعد المحاولة."}}
-
-// Render synchronously from the cached dataset on tab navigation; retain browser history.
-document.addEventListener("click",event=>{const a=event.target.closest?.(".explorer-tabs a");if(!a||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;event.preventDefault();const next=a.getAttribute("href");if(next!==location.hash){history.pushState(null,"",next);render();window.scrollTo(0,0)}});
+async function loadExplorer(id,requested){
+ const s=model.selectedSpecialties.find(s=>s.code===id),p=s?.programs.find(p=>p.explorerPath),host=$("explorer-content");
+ if(!p){host.textContent="لا توجد حزمة مستكشف موثقة لهذا التخصص.";return}
+ const tab=explorerTabs.some(x=>x[0]===requested)?requested:"objectives";
+ try{
+ let e=explorerCache.get(p.explorerPath);
+ if(!e){const r=await fetch(p.explorerPath);if(!r.ok)throw Error("HTTP "+r.status);e=await r.json();if(e.code!==id)throw Error("identity");explorerCache.set(p.explorerPath,e)}
+ if($("explorer-content")!==host||location.hash.split("/")[2]!==requested)return;
+ if(host.dataset.code!==id||!$("explorer-tab-content")){
+ host.dataset.code=id;
+ host.innerHTML='<p class="muted"><bdi>'+esc(e.code)+' · '+esc(e.edition)+' · '+esc(e.visa)+'</bdi> · نموذج استكشافي</p><nav class="explorer-tabs" aria-label="مستكشف البرنامج">'+explorerTabs.map(([k,t])=>'<a href="#program/'+esc(id)+'/'+k+'" data-tab="'+esc(k)+'">'+esc(t)+'</a>').join("")+'</nav><div id="explorer-tab-content"></div>';
+ }
+ host.querySelectorAll(".explorer-tabs a").forEach(a=>a.dataset.tab===tab?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+ $("explorer-tab-content").innerHTML=({objectives:objectivesView,achievement:achievementView,competencies:competenciesView,activities:activitiesView,curriculum:curriculumView,stage:stageView,resources:resourcesView,quality:explorerQuality})[tab](e);
+ if(tab==="objectives"){drawGoals(e);$("goal-query").addEventListener("input",()=>drawGoals(e));$("goal-category").addEventListener("change",()=>drawGoals(e))}
+ if(tab==="achievement")bindAchievement(e);
+ }catch(err){console.error("Program explorer:",err);if($("explorer-content")===host)host.textContent="تعذر تحميل بيانات البرنامج؛ أعد المحاولة."}
+}
