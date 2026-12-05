@@ -1,5 +1,5 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "documentVersion": "0.25",
   "date": "2026-12-05",
   "scope": "INSFP — أولوية BTS",
@@ -989,5 +989,23 @@
     "officialThreshold": null,
     "persistence": false,
     "policy": "فصل تحقق الأداء في الوضعية التجريبية عن تحقق الهدف لدى المتكون وفعالية المؤسسة؛ لا درجات أو نسب تجميعية أو حكم آلي."
+  },
+  "alignmentModel": {
+    "version": "1.0.0",
+    "scope": "IAA0713/2023 — reference exploration and synthetic scenarios",
+    "assessmentEnabled": false,
+    "persistence": false,
+    "officialThreshold": null,
+    "dimensions": [
+      "content",
+      "activities",
+      "methods",
+      "resources",
+      "time",
+      "assessment",
+      "stage",
+      "staffing"
+    ],
+    "policy": "المواءمة ليست مجرد توفر الموارد أو تنفيذ الأنشطة؛ لا تنقيط أو تجميع أو حكم مؤسسي أو قانوني. المقترحات ليست متطلبات وزارية."
   }
 }
