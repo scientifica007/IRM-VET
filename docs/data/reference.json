@@ -1,5 +1,5 @@
 {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "documentVersion": "0.25",
   "date": "2026-12-05",
   "scope": "INSFP — أولوية BTS",
@@ -2703,5 +2703,115 @@
     "persistence": false,
     "aggregateScore": null,
     "officialThreshold": null
+  },
+  "measurementModel": {
+    "version": "1.0.0",
+    "sourceRevision": "511250577bfd7a2e3ad35b016384808433c6ec01",
+    "scope": "synthetic aggregate count and evidence protocol; IAA0713 source context only",
+    "metrics": [
+      {
+        "id": "PLAN",
+        "title": "التغطية التخطيطية",
+        "unit": "الهدف الوحدوي × الفوج × الفترة",
+        "denominator": "الأهداف المنطبقة خلال الفترة",
+        "numerator": "الأهداف المرتبطة بتخطيط موثق",
+        "criterion": "IRCM-ORG-001",
+        "limit": "لا يثبت التنفيذ أو التعلم.",
+        "kind": "SYNTHETIC_PROTOCOL",
+        "threshold": null,
+        "assessmentEnabled": false
+      },
+      {
+        "id": "EXEC",
+        "title": "التغطية التنفيذية",
+        "unit": "الهدف الوحدوي × الفوج × الفترة",
+        "denominator": "الأهداف المنطبقة خلال الفترة",
+        "numerator": "الأهداف التي توجد أدلة على تنفيذ الأنشطة اللازمة لها وفق بروتوكول المثال",
+        "criterion": "IRCM-PED-002",
+        "limit": "لا يثبت تحقق الهدف، ولا تكفي حصة منفردة.",
+        "kind": "SYNTHETIC_PROTOCOL",
+        "threshold": null,
+        "assessmentEnabled": false
+      },
+      {
+        "id": "ASSESS",
+        "title": "التغطية التقويمية",
+        "unit": "الهدف الوحدوي × الفوج × الفترة",
+        "denominator": "الأهداف المنطبقة خلال الفترة",
+        "numerator": "الأهداف التي تناولتها وضعية تقييم موثقة وفق التعريف التجريبي",
+        "criterion": "IRCM-ASS-003",
+        "limit": "وجود تقييم لا يعني صدقه أو كفايته.",
+        "kind": "SYNTHETIC_PROTOCOL",
+        "threshold": null,
+        "assessmentEnabled": false
+      },
+      {
+        "id": "EVID",
+        "title": "التغطية الإثباتية",
+        "unit": "الهدف الوحدوي × الفوج × الفترة",
+        "denominator": "الأهداف المنطبقة خلال الفترة",
+        "numerator": "الأهداف التي تستوفي أدلتها بروتوكول الكفاية المفترض",
+        "criterion": "IRCM-ASS-002",
+        "limit": "الكفاية تحتاج تعريفًا وتحقيقًا؛ لا تعني الأداء الداعم.",
+        "kind": "SYNTHETIC_PROTOCOL",
+        "threshold": null,
+        "assessmentEnabled": false
+      },
+      {
+        "id": "ACH",
+        "title": "تحقق الأهداف — مؤشر مستقبلي",
+        "unit": "الهدف الوحدوي × الفوج × الفترة",
+        "denominator": "الأهداف المنطبقة خلال الفترة",
+        "numerator": "الأهداف التي تحقق شروط الحكم المحددة والمحققة مسبقًا",
+        "criterion": "IRCM-ASS-002",
+        "limit": "الحساب مقصور على فرضية اصطناعية؛ لا تعريف محقق لتجميع أداء أفراد الفوج ولا حكم فعلي.",
+        "kind": "SYNTHETIC_PROTOCOL",
+        "threshold": null,
+        "assessmentEnabled": false
+      },
+      {
+        "id": "REMED",
+        "title": "نتائج المعالجة — مؤشر مستقبلي",
+        "unit": "هدف × فوج × حالة معالجة محددة مسبقًا",
+        "denominator": "حالات الأهداف التي ثبت تعثرها وأدرجت للمعالجة في بداية المتابعة",
+        "numerator": "الحالات التي تدعم إعادة تقييم قابلة للمقارنة تحقق الهدف وفق قاعدة مفترضة",
+        "criterion": "IRCM-PED-003",
+        "limit": "لا أثر سببي للمعالجة من الفرق وحده، ولا حذف الحالات التي لم تعد تقيم.",
+        "kind": "SYNTHETIC_PROTOCOL",
+        "threshold": null,
+        "assessmentEnabled": false
+      }
+    ],
+    "evidenceTypes": [
+      {
+        "id": "document",
+        "title": "وثيقة مرجعية أو تنظيمية"
+      },
+      {
+        "id": "record",
+        "title": "سجل تنفيذ أو متابعة"
+      },
+      {
+        "id": "observation",
+        "title": "ملاحظة مباشرة"
+      },
+      {
+        "id": "performance",
+        "title": "منتج عمل أو عينة أداء"
+      },
+      {
+        "id": "interview",
+        "title": "مقابلة أو إفادة"
+      },
+      {
+        "id": "reassessment",
+        "title": "دليل إعادة تقييم"
+      }
+    ],
+    "assessmentEnabled": false,
+    "persistence": false,
+    "officialThreshold": null,
+    "aggregateScore": null,
+    "policy": "محاكاة حسابية فقط؛ لا بيانات فعلية أو نسبة فعالية معتمدة. كل وحدة ملاحظة تصنف مرة واحدة. غياب الأدلة ليس إخفاقًا. لا استدلال على المجتمع من عينة غير محققة، ولا تعويض بين المؤشرات أو المحورين."
   }
 }
