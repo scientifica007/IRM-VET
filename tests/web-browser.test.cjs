@@ -134,6 +134,18 @@ test('desktop and mobile: navigation, RTL, search, filters and reference guardra
   assert.equal(await page.locator('#igam-result').getAttribute('data-status'),'gap-in-example');
   await page.locator('#igam-applicability').selectOption('no');assert.equal(await page.locator('#igam-result').getAttribute('data-status'),'not-applicable');
   await page.locator('#igam-reset').click();assert.equal(await page.locator('#igam-result').getAttribute('data-status'),'applicability-unknown');
+  await page.locator('aside nav a[href="#criteria"]').click();await page.locator('#ircm-query').waitFor();
+  assert.equal(await page.locator('.ircm-card').count(),30);
+  await page.locator('#ircm-axis').selectOption('compliance');assert.equal(await page.locator('.ircm-card[data-kind="LEGAL_CANDIDATE"]').count(),12);
+  await page.locator('#ircm-axis').selectOption('effectiveness');assert.equal(await page.locator('.ircm-card').count(),18);
+  await page.locator('#ircm-query').fill('IRCM-TECH-001');assert.equal(await page.locator('.ircm-card').count(),1);
+  assert.ok((await page.locator('.ircm-card').textContent()).includes('طريقة التحقق'));
+  await page.getByRole('link',{name:'التطبيق التخصصي IAA0713'}).click();await page.locator('#ircm-module').waitFor();
+  assert.equal(await page.locator('#ircm-module option').count(),23);
+  assert.equal(await page.locator('.ircm-card').count(),11);
+  await page.locator('#ircm-module').selectOption('MC3');assert.equal(await page.locator('.ircm-card [data-reference="GAP"]').count(),11);
+  await page.locator('#ircm-query').fill('IRCM-ASS-002');assert.equal(await page.locator('.ircm-card').count(),1);
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
   await page.locator('nav a[href="#quality"]').click();
   await page.getByRole('heading',{name:'حدود التغطية وجودة البيانات'}).waitFor();
   assert.ok((await page.locator('#view').textContent()).includes('D6 = 0'));
