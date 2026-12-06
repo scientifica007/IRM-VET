@@ -7,7 +7,7 @@ Institutional Reference Model for Vocational Education and Training
 
 المحوران: الامتثال القانوني والتنظيمي؛ الفعالية والمردودية وتحقيق مخرجات التكوين. لا يُختزل أحدهما في الآخر.
 
-**الحالة الحالية: Phase 02 — Incremental Development & Reference Integration.** تطوير Web v0.1.7 وفق MVP مع استمرار التحقيق؛ لا اعتماد قانوني نهائي أو تقييم آلي. الإصدار الوثائقي R29 v0.25 محفوظ.
+**الحالة الحالية: Phase 02 — Incremental Development & Reference Integration.** تطوير Web v0.1.8 وفق MVP مع استمرار التحقيق؛ لا اعتماد قانوني نهائي أو تقييم آلي. الإصدار الوثائقي R29 v0.25 محفوظ.
 
 - [الانتقال إلى المرحلة الثانية](development/PHASE_02.md) · [مصادر التطبيق](docs/) · [تشغيل محلي](docs/README.md)
 
@@ -30,3 +30,5 @@ Institutional Reference Model for Vocational Education and Training
 - [النموذج المؤسساتي لتحليل الفجوات IGAM — v0.1.6](development/GAP_MODEL_01.md) — مقارنة افتراضية مشروطة وإعادة تحقق دون تنقيط.
 
 - [نموذج الوضعية المؤسساتية المثالية IISM — v0.1.7](development/IDEAL_STATE_MODEL_01.md) — ثلاثة ملفات وصفية مستقلة وسبعة مجالات.
+
+- [نموذج المعايير المرجعية المؤسساتية IRCM — v0.1.8](development/REFERENCE_CRITERIA_MODEL_01.md) — 18 معيارًا بحثيًا و12 مرشحًا قانونيًا غير مفعل.
