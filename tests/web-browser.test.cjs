@@ -49,6 +49,7 @@ test('desktop and mobile: navigation, RTL, search, filters and reference guardra
   await page.locator('#specialty-branch').selectOption('');
   await page.locator('#specialty-sector').selectOption('C');assert.equal(await page.locator('#specialty-results .specialty').count(),2);
   await page.locator('#specialty-sector').selectOption('');
+  await page.locator('#specialty-domain').selectOption('C15');assert.equal(await page.locator('#specialty-results .specialty').count(),1);assert.ok((await page.locator('#specialty-results').textContent()).includes('C150368'));assert.ok((await page.locator('#specialty-results').textContent()).includes('تحليل جودة المنتجات الصناعية'));await page.locator('#specialty-domain').selectOption('');assert.equal(await page.locator('#specialty-results .specialty').count(),6);
   await page.locator('#specialty-query').fill('IAA0713');assert.equal(await page.locator('#specialty-results .specialty').count(),1);
   await page.locator('#specialty-results summary').click();assert.ok(await page.getByText('3060 ساعة إجمالية',{exact:true}).isVisible());
   await page.getByRole('link',{name:'استكشاف أهداف التكوين والبرنامج'}).click();

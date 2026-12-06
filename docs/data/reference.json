@@ -1,5 +1,5 @@
 {
-  "version": "0.1.9",
+  "version": "0.2.0",
   "documentVersion": "0.25",
   "date": "2026-12-05",
   "scope": "INSFP — أولوية BTS",
@@ -714,8 +714,72 @@
       "مجموعة كفاءات",
       "كفاءة"
     ],
-    "status": "المقابلة الستية الحالية من فهرس ثانوي، إلى حين مطابقة البطاقات الأصلية.",
-    "archivistEvidence": "README: 795 تخصصًا / 1263 مجموعة / 9070 معرف كفاءة في لقطة التجربة؛ لا مساواة مع عدادات الموقع أو ادعاء اكتمال."
+    "status": "تمت مطابقة الهوية الهيكلية للتخصصات الستة في لقطة RNFC المؤرشفة بتاريخ 5 ديسمبر 2026؛ تحقيق البطاقات والأهداف والكفاءات مؤجل.",
+    "archivistEvidence": "README: 795 تخصصًا / 1263 مجموعة / 9070 معرف كفاءة في لقطة التجربة؛ لا مساواة مع عدادات الموقع أو ادعاء اكتمال.",
+    "snapshot": {
+      "extractedAt": "2026-12-05T02:26:07.992469+00:00",
+      "backend": "https://rnfc.dz/RNFCBackend",
+      "files": [
+        {
+          "name": "secteurs.json",
+          "records": 16,
+          "sha256": "8fa99b11b318098705cbc694c79192c52507e32996953a76aeb0e256246d849c"
+        },
+        {
+          "name": "domaines.json",
+          "records": 112,
+          "sha256": "0f2f0c9d2d3fccc2c1b3793bff9fde0c8bfcb31822be89be84eb2f94bfe09fb2"
+        },
+        {
+          "name": "sdomaines.json",
+          "records": 394,
+          "sha256": "839aa7b210fcc32ed389a53a4017fdab79522b84325734ed863a2f723416429c"
+        },
+        {
+          "name": "specialites.json",
+          "records": 796,
+          "sha256": "7380183fe9c4252ba901f93e7fe75ae7637c9fa8886db41c586d4b3e03f9de8b"
+        }
+      ],
+      "records": {
+        "sectors": 16,
+        "domains": 112,
+        "subdomains": 394,
+        "specialties": 796,
+        "blocks": 1265,
+        "competencies": 9211
+      },
+      "uniqueIds": {
+        "sectors": 16,
+        "domains": 112,
+        "subdomains": 394,
+        "specialties": 795,
+        "blocks": 1263,
+        "competencies": 9070
+      },
+      "publicExports": {
+        "reportedAt": "2026-12-06T01:27:40.326168+00:00",
+        "target": 4116,
+        "verified": 4080,
+        "pending": 25,
+        "failed": 5,
+        "review": 6,
+        "complete": false
+      },
+      "quality": {
+        "differentSpecialtyIdGroups": 1,
+        "differentBlockIdGroups": 2,
+        "duplicateCompetencyIdGroups": 122,
+        "differentCompetencyIdGroups": 32,
+        "specialtiesWithoutCompetencies": 148,
+        "competencyIdsWithoutLink": 4098,
+        "competencyIdsWithCandidateLink": 4972
+      },
+      "sourceKind": "USER_ARCHIVED_RNFC_BACKEND_SNAPSHOT",
+      "liveVerified": false,
+      "report": "https://github.com/scientifica007/IRM-VET/blob/main/development/RNFC_INTEGRATION_01.md",
+      "scope": "مطابقة أربعة ملفات كاملة؛ إدماج ستة سجلات فقط. أعداد الكتل والكفاءات من تقارير الأرشفة، لا إعادة تعداد مستقلة في هذا الإصدار."
+    }
   },
   "selectedSpecialties": [
     {
@@ -737,14 +801,55 @@
       },
       "rnfc": {
         "codeReported": "IAA0713",
-        "titleReported": "مراقبة النوعية في الصناعات الغدائية",
+        "titleReported": "مراقبة النوعية في الصناعات الغذائية",
         "sectorCodeReported": "C",
         "sectorReported": "الصناعة",
-        "domain": null,
-        "subdomain": null,
+        "domain": {
+          "id": "C15",
+          "titleAr": "الجودة والتحاليل الصناعية",
+          "titleFr": "Qualité et analyses industrielles"
+        },
+        "subdomain": {
+          "id": "C1503",
+          "titleAr": "تحليل جودة المنتجات الصناعية",
+          "titleFr": "Analyse qualité de produits industriels"
+        },
         "officialCardVerified": false,
-        "source": "https://kafaa.work/ar/specialites",
-        "status": "قرينة من فهرس ثانوي؛ البطاقة الرسمية غير متحققة."
+        "source": "https://rnfc.dz/fr/specialite/C150368",
+        "status": "هوية مطابقة في اللقطة المؤرشفة؛ وجود البطاقتين مثبت بالاسم في الأرشيف، لا تحقيق كامل للمضمون أو الانطباق.",
+        "previousSecondaryEvidence": {
+          "codeReported": "IAA0713",
+          "titleReported": "مراقبة النوعية في الصناعات الغدائية",
+          "sectorCodeReported": "C",
+          "sectorReported": "الصناعة",
+          "domain": null,
+          "subdomain": null,
+          "officialCardVerified": false,
+          "source": "https://kafaa.work/ar/specialites",
+          "status": "قرينة من فهرس ثانوي؛ البطاقة الرسمية غير متحققة."
+        },
+        "id": "C150368",
+        "titleFr": "CONTRÔLE DE QUALITÉ DANS LES INDUSTRIES AGROALIMENTAIRE",
+        "sectorFr": "INDUSTRIE",
+        "durationSource": "30 mois",
+        "admissionSource": "3ème Année Secondaire",
+        "qualificationLevel": 5,
+        "diplomaSource": "Brevet de technicien supérieur (BTS)",
+        "trainingTypeSource": "Diplomante",
+        "durationMonths": 30,
+        "publicCardAr": "https://rnfc.dz/specialite/C150368",
+        "publicCardFr": "https://rnfc.dz/fr/specialite/C150368",
+        "sourceKind": "ARCHIVED_BACKEND_MATCH",
+        "identityMatches": 1,
+        "codeMatches": 1,
+        "parentChainVerified": true,
+        "archivedCards": {
+          "ar": "LOCATED",
+          "fr": "LOCATED",
+          "contentVerified": false
+        },
+        "currentApplicability": null,
+        "approvalDecision": null
       },
       "archiveDiscovery": {
         "status": "مجلدات مرشحة بالرمز؛ لم تتحقق محتوياتها أو المصادقة أو السريان.",
@@ -828,11 +933,52 @@
         "titleReported": "إعلام آلي / خيار: قاعدة المعطيات",
         "sectorCodeReported": "L",
         "sectorReported": "دعم المؤسسة",
-        "domain": null,
-        "subdomain": null,
+        "domain": {
+          "id": "L18",
+          "titleAr": "أنظمة المعلومات الاتصالات",
+          "titleFr": "Systèmes d’information et de télécommunication"
+        },
+        "subdomain": {
+          "id": "L1805",
+          "titleAr": "دراسات وتطوير تكنولوجيا المعلومات",
+          "titleFr": "-Études et développement informatique"
+        },
         "officialCardVerified": false,
-        "source": "https://kafaa.work/ar/specialites",
-        "status": "قرينة من فهرس ثانوي؛ البطاقة الرسمية غير متحققة."
+        "source": "https://rnfc.dz/fr/specialite/L180520",
+        "status": "هوية مطابقة في اللقطة المؤرشفة؛ وجود البطاقتين مثبت بالاسم في الأرشيف، لا تحقيق كامل للمضمون أو الانطباق.",
+        "previousSecondaryEvidence": {
+          "codeReported": "INT0703",
+          "titleReported": "إعلام آلي / خيار: قاعدة المعطيات",
+          "sectorCodeReported": "L",
+          "sectorReported": "دعم المؤسسة",
+          "domain": null,
+          "subdomain": null,
+          "officialCardVerified": false,
+          "source": "https://kafaa.work/ar/specialites",
+          "status": "قرينة من فهرس ثانوي؛ البطاقة الرسمية غير متحققة."
+        },
+        "id": "L180520",
+        "titleFr": "Informatique / option: Base de données",
+        "sectorFr": "SUPPORT A L 'ENTREPRISE",
+        "durationSource": "30 mois",
+        "admissionSource": "3ème Année Secondaire",
+        "qualificationLevel": 5,
+        "diplomaSource": "Brevet de technicien supérieur (BTS)",
+        "trainingTypeSource": "Diplomante",
+        "durationMonths": 30,
+        "publicCardAr": "https://rnfc.dz/specialite/L180520",
+        "publicCardFr": "https://rnfc.dz/fr/specialite/L180520",
+        "sourceKind": "ARCHIVED_BACKEND_MATCH",
+        "identityMatches": 1,
+        "codeMatches": 1,
+        "parentChainVerified": true,
+        "archivedCards": {
+          "ar": "LOCATED",
+          "fr": "LOCATED",
+          "contentVerified": false
+        },
+        "currentApplicability": null,
+        "approvalDecision": null
       },
       "archiveDiscovery": {
         "status": "مجلدات مرشحة بالرمز؛ لم تتحقق محتوياتها أو المصادقة أو السريان.",
@@ -862,12 +1008,53 @@
         "codeReported": "BTP0720",
         "titleReported": "مُسيّر أشغال البناء",
         "sectorCodeReported": "F",
-        "sectorReported": "البناء، الأشغال العمومية والري",
-        "domain": null,
-        "subdomain": null,
+        "sectorReported": "البناء ،الأشغال العمومية والري",
+        "domain": {
+          "id": "F11",
+          "titleAr": "إدارة وقيادة ورش البناء والأشغال العمومية والري",
+          "titleFr": "Direction et conduite de chantier en BTPH"
+        },
+        "subdomain": {
+          "id": "F1102",
+          "titleAr": "تسيير أشغال البناء والأشغال العمومية",
+          "titleFr": "Conduite de travaux du BTP"
+        },
         "officialCardVerified": false,
-        "source": "https://kafaa.work/ar/specialites",
-        "status": "قرينة من فهرس ثانوي؛ البطاقة الرسمية غير متحققة."
+        "source": "https://rnfc.dz/fr/specialite/F110251",
+        "status": "هوية مطابقة في اللقطة المؤرشفة؛ وجود البطاقتين مثبت بالاسم في الأرشيف، لا تحقيق كامل للمضمون أو الانطباق.",
+        "previousSecondaryEvidence": {
+          "codeReported": "BTP0720",
+          "titleReported": "مُسيّر أشغال البناء",
+          "sectorCodeReported": "F",
+          "sectorReported": "البناء، الأشغال العمومية والري",
+          "domain": null,
+          "subdomain": null,
+          "officialCardVerified": false,
+          "source": "https://kafaa.work/ar/specialites",
+          "status": "قرينة من فهرس ثانوي؛ البطاقة الرسمية غير متحققة."
+        },
+        "id": "F110251",
+        "titleFr": "CONDUCTEUR DE TRAVAUX BATIMENT",
+        "sectorFr": "BÂTIMENT, TRAVAUX PUBLICS ET HYDRAULIQUE",
+        "durationSource": "30mois",
+        "admissionSource": "3 Année Secondaire",
+        "qualificationLevel": 5,
+        "diplomaSource": "Brevet de technicien supérieur (BTS)",
+        "trainingTypeSource": "Diplomante",
+        "durationMonths": 30,
+        "publicCardAr": "https://rnfc.dz/specialite/F110251",
+        "publicCardFr": "https://rnfc.dz/fr/specialite/F110251",
+        "sourceKind": "ARCHIVED_BACKEND_MATCH",
+        "identityMatches": 1,
+        "codeMatches": 1,
+        "parentChainVerified": true,
+        "archivedCards": {
+          "ar": "LOCATED",
+          "fr": "LOCATED",
+          "contentVerified": false
+        },
+        "currentApplicability": null,
+        "approvalDecision": null
       },
       "archiveDiscovery": {
         "status": "مجلدات مرشحة بالرمز؛ لم تتحقق محتوياتها أو المصادقة أو السريان.",
@@ -898,11 +1085,52 @@
         "titleReported": "تسيير الموارد البشرية",
         "sectorCodeReported": "L",
         "sectorReported": "دعم المؤسسة",
-        "domain": null,
-        "subdomain": null,
+        "domain": {
+          "id": "L15",
+          "titleAr": "الموارد البشرية",
+          "titleFr": "Ressources humaines"
+        },
+        "subdomain": {
+          "id": "L1503",
+          "titleAr": "مساعد في الموارد البشرية",
+          "titleFr": "-Assistant en ressources humaines"
+        },
         "officialCardVerified": false,
-        "source": "https://kafaa.work/ar/specialites",
-        "status": "قرينة من فهرس ثانوي؛ البطاقة الرسمية غير متحققة."
+        "source": "https://rnfc.dz/fr/specialite/L150317",
+        "status": "هوية مطابقة في اللقطة المؤرشفة؛ وجود البطاقتين مثبت بالاسم في الأرشيف، لا تحقيق كامل للمضمون أو الانطباق.",
+        "previousSecondaryEvidence": {
+          "codeReported": "TAG0717",
+          "titleReported": "تسيير الموارد البشرية",
+          "sectorCodeReported": "L",
+          "sectorReported": "دعم المؤسسة",
+          "domain": null,
+          "subdomain": null,
+          "officialCardVerified": false,
+          "source": "https://kafaa.work/ar/specialites",
+          "status": "قرينة من فهرس ثانوي؛ البطاقة الرسمية غير متحققة."
+        },
+        "id": "L150317",
+        "titleFr": "Gestion des ressources humaines",
+        "sectorFr": "SUPPORT A L 'ENTREPRISE",
+        "durationSource": "30 mois",
+        "admissionSource": "3ème Année Secondaire",
+        "qualificationLevel": 5,
+        "diplomaSource": "Brevet de technicien supérieur (BTS)",
+        "trainingTypeSource": "Diplomante",
+        "durationMonths": 30,
+        "publicCardAr": "https://rnfc.dz/specialite/L150317",
+        "publicCardFr": "https://rnfc.dz/fr/specialite/L150317",
+        "sourceKind": "ARCHIVED_BACKEND_MATCH",
+        "identityMatches": 1,
+        "codeMatches": 1,
+        "parentChainVerified": true,
+        "archivedCards": {
+          "ar": "LOCATED",
+          "fr": "LOCATED",
+          "contentVerified": false
+        },
+        "currentApplicability": null,
+        "approvalDecision": null
       },
       "archiveDiscovery": {
         "status": "مجلدات مرشحة بالرمز؛ لم تتحقق محتوياتها أو المصادقة أو السريان.",
@@ -930,14 +1158,55 @@
       },
       "rnfc": {
         "codeReported": "TAG0714",
-        "titleReported": "المحاسبة والتسيير",
+        "titleReported": "المحاسبة  والتسيير",
         "sectorCodeReported": "L",
         "sectorReported": "دعم المؤسسة",
-        "domain": null,
-        "subdomain": null,
+        "domain": {
+          "id": "L12",
+          "titleAr": "المحاسبة والمالية",
+          "titleFr": "Comptabilité et finance"
+        },
+        "subdomain": {
+          "id": "L1206",
+          "titleAr": "المحاسبة",
+          "titleFr": "-Comptabilité"
+        },
         "officialCardVerified": false,
-        "source": "https://kafaa.work/ar/specialites",
-        "status": "قرينة من فهرس ثانوي؛ البطاقة الرسمية غير متحققة."
+        "source": "https://rnfc.dz/fr/specialite/L120620",
+        "status": "هوية مطابقة في اللقطة المؤرشفة؛ وجود البطاقتين مثبت بالاسم في الأرشيف، لا تحقيق كامل للمضمون أو الانطباق.",
+        "previousSecondaryEvidence": {
+          "codeReported": "TAG0714",
+          "titleReported": "المحاسبة والتسيير",
+          "sectorCodeReported": "L",
+          "sectorReported": "دعم المؤسسة",
+          "domain": null,
+          "subdomain": null,
+          "officialCardVerified": false,
+          "source": "https://kafaa.work/ar/specialites",
+          "status": "قرينة من فهرس ثانوي؛ البطاقة الرسمية غير متحققة."
+        },
+        "id": "L120620",
+        "titleFr": "Comptabilité et gestion",
+        "sectorFr": "SUPPORT A L 'ENTREPRISE",
+        "durationSource": "30 mois",
+        "admissionSource": "3ème Année Secondaire",
+        "qualificationLevel": 5,
+        "diplomaSource": "Brevet de technicien supérieur (BTS)",
+        "trainingTypeSource": "Diplomante",
+        "durationMonths": 30,
+        "publicCardAr": "https://rnfc.dz/specialite/L120620",
+        "publicCardFr": "https://rnfc.dz/fr/specialite/L120620",
+        "sourceKind": "ARCHIVED_BACKEND_MATCH",
+        "identityMatches": 1,
+        "codeMatches": 1,
+        "parentChainVerified": true,
+        "archivedCards": {
+          "ar": "LOCATED",
+          "fr": "LOCATED",
+          "contentVerified": false
+        },
+        "currentApplicability": null,
+        "approvalDecision": null
       },
       "archiveDiscovery": {
         "status": "مجلدات مرشحة بالرمز؛ لم تتحقق محتوياتها أو المصادقة أو السريان.",
@@ -968,11 +1237,52 @@
         "titleReported": "الكهرباء الصناعية",
         "sectorCodeReported": "C",
         "sectorReported": "الصناعة",
-        "domain": null,
-        "subdomain": null,
+        "domain": {
+          "id": "C26",
+          "titleAr": "إلكترونيك وكهرباء",
+          "titleFr": "Électronique et électricité"
+        },
+        "subdomain": {
+          "id": "C2602",
+          "titleAr": "التوصيل الكهربائي والكهروميكانيكي",
+          "titleFr": "Câblage électrique et électromécanique"
+        },
         "officialCardVerified": false,
-        "source": "https://kafaa.work/ar/specialites",
-        "status": "قرينة من فهرس ثانوي؛ البطاقة الرسمية غير متحققة."
+        "source": "https://rnfc.dz/fr/specialite/C260277",
+        "status": "هوية مطابقة في اللقطة المؤرشفة؛ وجود البطاقتين مثبت بالاسم في الأرشيف، لا تحقيق كامل للمضمون أو الانطباق.",
+        "previousSecondaryEvidence": {
+          "codeReported": "ELE0714",
+          "titleReported": "الكهرباء الصناعية",
+          "sectorCodeReported": "C",
+          "sectorReported": "الصناعة",
+          "domain": null,
+          "subdomain": null,
+          "officialCardVerified": false,
+          "source": "https://kafaa.work/ar/specialites",
+          "status": "قرينة من فهرس ثانوي؛ البطاقة الرسمية غير متحققة."
+        },
+        "id": "C260277",
+        "titleFr": "Electricité industrielle",
+        "sectorFr": "INDUSTRIE",
+        "durationSource": "30 mois",
+        "admissionSource": "3ème Année Secondaire",
+        "qualificationLevel": 5,
+        "diplomaSource": "Brevet de technicien supérieur (BTS)",
+        "trainingTypeSource": "Diplomante",
+        "durationMonths": 30,
+        "publicCardAr": "https://rnfc.dz/specialite/C260277",
+        "publicCardFr": "https://rnfc.dz/fr/specialite/C260277",
+        "sourceKind": "ARCHIVED_BACKEND_MATCH",
+        "identityMatches": 1,
+        "codeMatches": 1,
+        "parentChainVerified": true,
+        "archivedCards": {
+          "ar": "LOCATED",
+          "fr": "LOCATED",
+          "contentVerified": false
+        },
+        "currentApplicability": null,
+        "approvalDecision": null
       },
       "archiveDiscovery": {
         "status": "مجلدات مرشحة بالرمز؛ لم تتحقق محتوياتها أو المصادقة أو السريان.",
